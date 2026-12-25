@@ -3,10 +3,20 @@
 網站：https://kching1228-oss.github.io/
 
 - `index.html`：服務頁
-- `fan-maintenance.html`：風機保養知識
-- `fan-selection.html`：風機選機知識
+- `fan-maintenance.html`：風機保養
+- `fan-troubleshooting.html`：故障排除
+- `parking-ventilation.html`：地下停車場通風
+- `community-fan-guide.html`：社區管委會指南
+- `fan-selection.html`：風機選機
+- `fan-airflow-pressure.html`：風量與靜壓計算、試算工具
+- `fan-types.html`：風機種類比較
+- `fan-products.html`：順光風機系列
+- `fan-replacement.html`：更換與訂做
+- `fan-energy.html`：風機節能
+- `fan-glossary.html`：名詞解釋
 - `style.css`：版面樣式
 - `llms.txt`：純文字摘要
+- `googlee6d436257cf35f42.html`：Google Search Console 驗證檔，不可刪除
 - `robots.txt`、`sitemap.xml`：給搜尋引擎使用
 
 推送到 `main` 後，GitHub Pages 會自動更新網站。

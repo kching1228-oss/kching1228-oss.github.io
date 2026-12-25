@@ -41,3 +41,22 @@ main li { margin:5px 0; }
   th, td { padding-right:10px; }
   tbody th { white-space:normal; min-width:4.2em; }
 }
+.toc { background:#eef4f6; border-radius:8px; padding:18px 24px; margin-top:32px; }
+.toc h2 { font-size:1.05rem; margin:0 0 6px; }
+.toc ul { margin:0; padding-left:1.1em; columns:2 300px; column-gap:32px; }
+main section { scroll-margin-top:16px; }
+main h3 { margin-top:26px; }
+.svc h3 { margin-top:0; }
+.terms { grid-template-columns:9em 1fr; gap:12px 18px; }
+.terms dt { color:var(--ink); font-weight:600; }
+blockquote { margin:16px 0; padding:16px 20px; border:1px solid var(--line); border-radius:6px; }
+figure { margin:20px 0; }
+figure svg { width:100%; max-width:600px; height:auto; display:block; }
+figcaption { color:var(--mute); font-size:.95rem; }
+.calc fieldset { border:1px solid var(--line); border-radius:8px; padding:14px 18px 16px; margin:0 0 14px; display:flex; flex-wrap:wrap; gap:12px 18px; }
+.calc legend { font-weight:600; padding:0 6px; }
+.calc label { display:flex; flex-direction:column; font-size:.95rem; color:var(--mute); }
+.calc input { font:inherit; color:var(--ink); width:9em; padding:7px 10px; border:1px solid #8a9aa2; border-radius:5px; }
+.calc input:focus-visible { outline:3px solid #f2b84b; outline-offset:1px; }
+.calc output { flex-basis:100%; font-weight:600; }
+@media (max-width:560px) { .terms { grid-template-columns:1fr; gap:2px; } .terms dd { margin-bottom:12px; } }

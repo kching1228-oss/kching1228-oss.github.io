@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>風量與靜壓計算：公式、風管阻力、馬達功率與線上試算｜順光創新</title>
+<meta name="description" content="風機風量、風速、風管壓力損失、全壓、靜壓和軸功率的計算公式，附一個從頭算到尾的例子，以及可以直接輸入數字的試算工具。">
+<link rel="canonical" href="https://kching1228-oss.github.io/fan-airflow-pressure.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="風量與靜壓計算：公式、風管阻力、馬達功率與線上試算">
+<meta property="og:description" content="風機風量、風速、風管壓力損失、全壓、靜壓和軸功率的計算公式，附一個從頭算到尾的例子，以及可以直接輸入數字的試算工具。">
+<meta property="og:url" content="https://kching1228-oss.github.io/fan-airflow-pressure.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://kching1228-oss.github.io/fan-airflow-pressure.html#article",
+   "headline": "風量與靜壓計算：公式、風管阻力、馬達功率與線上試算",
+   "description": "風機風量、風速、風管壓力損失、全壓、靜壓和軸功率的計算公式，附一個從頭算到尾的例子，以及可以直接輸入數字的試算工具。",
+   "inLanguage": "zh-Hant-TW",
+   "url": "https://kching1228-oss.github.io/fan-airflow-pressure.html",
+   "mainEntityOfPage": "https://kching1228-oss.github.io/fan-airflow-pressure.html",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "author": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://kching1228-oss.github.io/#org",
+   "name": "順光創新股份有限公司",
+   "url": "https://www.shun-kuang.com.tw/",
+   "telephone": "+886-2-2269-6111",
+   "email": "sales@shun-kuang.com.tw"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "順光創新 吳家慶",
+     "item": "https://kching1228-oss.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "風量與靜壓計算",
+     "item": "https://kching1228-oss.github.io/fan-airflow-pressure.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://kching1228-oss.github.io/fan-airflow-pressure.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "CMM、CMH 和 CFM 怎麼換算？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "1 CMM 等於60 CMH。1 CMH 約等於0.589 CFM。1 CFM 約等於1.70 CMH。CMM 是每分鐘立方公尺，CMH 是每小時立方公尺，CFM 是每分鐘立方英尺。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "風管變小，風量會變大嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不會。風管變小時風速會提高，但阻力大幅增加，實際風量通常會減少，噪音和耗電也會上升。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "靜壓越高的風機越好嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不是。靜壓要剛好符合系統需要。靜壓選太高，風量可能超過需求，增加噪音、耗電，某些風機還會造成馬達過載。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<nav aria-label="主選單"><a href="./">服務項目</a><a href="fan-maintenance.html">保養</a><a href="fan-troubleshooting.html">故障排除</a><a href="parking-ventilation.html">停車場通風</a><a href="fan-selection.html">選機</a><a href="fan-products.html">順光風機系列</a><a href="./#knowledge">全部主題</a></nav>
+<p class="who">順光創新股份有限公司　吳家慶</p>
+<h1><span>風量與靜壓計算：</span><span>公式、例子與試算</span></h1>
+<p class="lead">公式、完整例子，以及可以直接輸入數字的試算工具。</p>
+</div></header>
+<main class="wrap">
+<nav class="toc" aria-label="本頁目錄"><h2>本頁內容</h2><ul><li><a href="#s1">風機試算工具</a></li><li><a href="#s2">風量怎麼算？</a></li><li><a href="#s3">風速怎麼算？</a></li><li><a href="#s4">風管阻力怎麼算？</a></li><li><a href="#s5">完整例子：從風量算到馬達</a></li><li><a href="#s6">全壓、靜壓和動壓差在哪裡？</a></li><li><a href="#s7">性能曲線怎麼看？</a></li><li><a href="#s8">改變轉速會怎樣？</a></li><li><a href="#s9">兩台風機一起用，風量會變兩倍嗎？</a></li><li><a href="#s10">現場怎麼量風量？</a></li><li><a href="#s11">常用單位換算</a></li><li><a href="#faq">常見問題</a></li></ul></nav>
+<section id="s1">
+<h2>風機試算工具</h2>
+<p>輸入數字就會自動計算。結果是初步估算，正式選機要用完整的風管資料。</p>
+<form class="calc" onsubmit="return false">
+<fieldset><legend>1. 需要的風量</legend>
+<label>長（m）<input id="c-l" type="number" min="0" step="any" value="10"></label>
+<label>寬（m）<input id="c-w" type="number" min="0" step="any" value="8"></label>
+<label>高（m）<input id="c-h" type="number" min="0" step="any" value="3"></label>
+<label>每小時換氣次數<input id="c-n" type="number" min="0" step="any" value="6"></label>
+<output id="o-q"></output></fieldset>
+<fieldset><legend>2. 風管風速</legend>
+<label>風量（m³/h）<input id="c-q" type="number" min="0" step="any" value="6000"></label>
+<label>圓風管直徑（mm）<input id="c-d" type="number" min="0" step="any" value="500"></label>
+<output id="o-v"></output></fieldset>
+<fieldset><legend>3. 風機軸功率（使用上面的風量）</legend>
+<label>全壓（Pa）<input id="c-p" type="number" min="0" step="any" value="290"></label>
+<label>風機效率（%）<input id="c-e" type="number" min="1" max="100" step="any" value="60"></label>
+<output id="o-k"></output></fieldset>
+</form>
+<script>
+(function(){
+  var g=function(i){return document.getElementById(i)}, v=function(i){return parseFloat(g(i).value)};
+  var f=function(x,d){return x.toLocaleString("zh-TW",{maximumFractionDigits:d})};
+  var show=function(i,ok,t){g(i).textContent=ok?t:"請輸入大於 0 的數字"};
+  function run(){
+    var a=v("c-l")*v("c-w")*v("c-h")*v("c-n");
+    show("o-q",a>0,"需要約 "+f(a,0)+" m³/h（"+f(a/60,1)+" CMM，"+f(a*0.5886,0)+" CFM）");
+    var q=v("c-q"),d=v("c-d")/1000,s=q/3600/(Math.PI*d*d/4);
+    show("o-v",q>0&&d>0,"風速約 "+f(s,1)+" m/s，動壓約 "+f(0.6*s*s,0)+" Pa"+(s>10?"。風速偏高，可以考慮加大風管":""));
+    var k=q/3600*v("c-p")/(10*v("c-e"));
+    show("o-k",k>0&&isFinite(k)&&v("c-e")<=100,"軸功率約 "+f(k,2)+" kW（"+f(k/0.746,2)+" HP），尚未加傳動損失和馬達餘裕");
+  }
+  document.querySelector(".calc").addEventListener("input",run); run();
+})();
+</script>
+</section>
+<section id="s2">
+<h2>風量怎麼算？</h2>
+<p class="formula"><strong>風量（m³/h）＝ 空間體積（m³）× 每小時換氣次數</strong></p>
+<p>例如空間長10公尺、寬8公尺、高3公尺，體積是240 m³。每小時換氣6次，風量就是1,440 m³/h。6次只是示範，實際次數要看用途、發熱量和法規。</p>
+<h3>用散熱量計算</h3>
+<p class="formula"><strong>風量（m³/h）≒ 發熱量（kW）× 3,000 ÷ 允許溫升（°C）</strong></p>
+<p>例如機房發熱10 kW，允許室內比室外高5°C，需要約6,000 m³/h。這個公式以一般常溫空氣估算，沒有計入牆面傳熱。室外溫度已經太高時，只靠通風無法把室溫降到比室外低。</p>
+</section>
+<section id="s3">
+<h2>風速怎麼算？</h2>
+<p class="formula"><strong>風速（m/s）＝ 風量（m³/s）÷ 風管截面積（m²）</strong></p>
+<p>風量從 m³/h 換成 m³/s，要除以3,600。圓形風管的截面積是 π × 直徑² ÷ 4。</p>
+<p>一般低速風管系統的風速大約在2到10 m/s之間。風速越高，風管可以越小，但阻力、噪音和耗電都會增加。</p>
+</section>
+<section id="s4">
+<h2>風管阻力怎麼算？</h2>
+<h3>動壓</h3>
+<p class="formula"><strong>動壓（Pa）＝ 0.5 × 空氣密度（約1.2 kg/m³）× 風速²</strong></p>
+<h3>直管的摩擦損失</h3>
+<p class="formula"><strong>摩擦損失（Pa）＝ 摩擦係數 × 長度 ÷ 直徑 × 動壓</strong></p>
+<p>鍍鋅鐵皮風管初步估算時，摩擦係數常用0.02左右。</p>
+<h3>彎頭和其他零件的損失</h3>
+<p class="formula"><strong>局部損失（Pa）＝ 損失係數 × 動壓</strong></p>
+<div class="table"><table>
+<thead><tr><th scope="col">零件</th><th scope="col">損失係數的概略範圍</th></tr></thead>
+<tbody>
+<tr><th scope="row">大半徑圓彎頭（90度）</th><td>0.2到0.4</td></tr>
+<tr><th scope="row">有導流片的直角彎頭</th><td>0.2到0.4</td></tr>
+<tr><th scope="row">沒有導流片的直角彎頭</th><td>1.1到1.4</td></tr>
+<tr><th scope="row">空氣排到開放空間</th><td>1.0</td></tr>
+</tbody></table></div>
+<p>濾網、百葉、風門和消音箱的損失，直接查廠商資料。濾網要用「需要更換時」的壓損，不是全新時的壓損。</p>
+</section>
+<section id="s5">
+<h2>完整例子：從風量算到馬達</h2>
+<p>條件：排風量6,000 m³/h，使用直徑500 mm的圓形風管，直管30公尺，3個大半徑彎頭，濾網100 Pa，外牆百葉30 Pa。</p>
+<div class="table"><table>
+<thead><tr><th scope="col">步驟</th><th scope="col">計算</th><th scope="col">結果</th></tr></thead>
+<tbody>
+<tr><th scope="row">風量換算</th><td>6,000 ÷ 3,600</td><td>1.67 m³/s</td></tr>
+<tr><th scope="row">截面積</th><td>π × 0.5² ÷ 4</td><td>0.196 m²</td></tr>
+<tr><th scope="row">風速</th><td>1.67 ÷ 0.196</td><td>約8.5 m/s</td></tr>
+<tr><th scope="row">動壓</th><td>0.5 × 1.2 × 8.5²</td><td>約43 Pa</td></tr>
+<tr><th scope="row">直管損失</th><td>0.02 × 30 ÷ 0.5 × 43</td><td>約52 Pa</td></tr>
+<tr><th scope="row">彎頭損失</th><td>3 × 0.3 × 43</td><td>約39 Pa</td></tr>
+<tr><th scope="row">濾網與百葉</th><td>100 ＋ 30</td><td>130 Pa</td></tr>
+<tr><th scope="row">出口動壓損失</th><td>1.0 × 43</td><td>約43 Pa</td></tr>
+<tr><th scope="row">全壓合計</th><td>52 ＋ 39 ＋ 130 ＋ 43</td><td>約264 Pa</td></tr>
+<tr><th scope="row">加上10%餘裕</th><td>264 × 1.1</td><td>約290 Pa</td></tr>
+<tr><th scope="row">軸功率（效率60%）</th><td>1.67 × 290 ÷（1000 × 0.6）</td><td>約0.81 kW</td></tr>
+</tbody></table></div>
+<p>軸功率約0.81 kW，加上傳動損失和餘裕後，可以考慮1.1 kW（1.5 HP）的馬達。</p>
+<h3>如果風管改小會怎樣？</h3>
+<p>同樣的風量，風管直徑從500 mm改成400 mm，風速會從8.5 m/s升到約13.3 m/s，直管的摩擦損失會變成約3倍。省下的風管費用，之後會變成更大的馬達、更多的電費和噪音。</p>
+</section>
+<section id="s6">
+<h2>全壓、靜壓和動壓差在哪裡？</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">名稱</th><th scope="col">意思</th></tr></thead>
+<tbody>
+<tr><th scope="row">動壓</th><td>空氣流動本身帶有的壓力，和風速的平方成正比</td></tr>
+<tr><th scope="row">靜壓</th><td>空氣對風管壁的壓力，用來克服阻力</td></tr>
+<tr><th scope="row">全壓</th><td>靜壓加動壓</td></tr>
+</tbody></table></div>
+<p>型錄有的標示靜壓，有的標示全壓，比較前要先確認。用全壓計算功率時，效率也要用全壓效率。</p>
+</section>
+<section id="s7">
+<h2>性能曲線怎麼看？</h2>
+<figure><svg viewBox="0 0 560 330" role="img" aria-label="風機性能曲線往右下降，系統阻力曲線往右上升，兩線交點是運轉點；濾網變髒時交點往左移">
+<g fill="none" stroke="#17242b" stroke-width="1.5"><path d="M60 20V280H530"/></g>
+<path d="M60 70C190 60 330 90 490 262" fill="none" stroke="#0b5f7a" stroke-width="3.5"/>
+<path d="M60 280Q270 270 424 90" fill="none" stroke="#b4540a" stroke-width="3"/>
+<path d="M60 280Q210 262 300 60" fill="none" stroke="#b4540a" stroke-width="3" stroke-dasharray="7 6"/>
+<g font-size="15" fill="#17242b"><text x="70" y="50">風機性能曲線</text><text x="410" y="76">正常的系統曲線</text><text x="215" y="40">濾網變髒後</text>
+<text x="295" y="312" text-anchor="middle">風量</text><text x="22" y="150" text-anchor="middle" transform="rotate(-90 22 150)" dy="8">壓力</text></g>
+<g font-size="15" fill="#17242b"><circle cx="365" cy="152" r="7"/><circle cx="279" cy="104" r="7" fill="#fff" stroke="#17242b" stroke-width="2.5"/><text x="391" y="155">運轉點</text></g></svg><figcaption>實線交點是正常的運轉點。濾網變髒後，運轉點往左移，風量變小。</figcaption></figure>
+<ul>
+<li>往右下的曲線是風機性能：風量越大，能提供的壓力越小。</li>
+<li>往右上的曲線是系統阻力：風量變2倍，阻力約變4倍。</li>
+<li>兩條線的交點就是實際運轉點。</li>
+<li>濾網變髒，系統曲線會變陡，交點往左移，風量變小。</li>
+</ul>
+</section>
+<section id="s8">
+<h2>改變轉速會怎樣？</h2>
+<p>同一台風機、同一套管路，風量和轉速成正比，壓力和轉速的平方成正比，功率和轉速的立方成正比。</p>
+<div class="table"><table>
+<thead><tr><th scope="col">轉速</th><th scope="col">風量</th><th scope="col">壓力</th><th scope="col">功率</th></tr></thead>
+<tbody>
+<tr><th scope="row">80%</th><td>80%</td><td>64%</td><td>約51%</td></tr>
+<tr><th scope="row">90%</th><td>90%</td><td>81%</td><td>約73%</td></tr>
+<tr><th scope="row">100%</th><td>100%</td><td>100%</td><td>100%</td></tr>
+<tr><th scope="row">110%</th><td>110%</td><td>121%</td><td>約133%</td></tr>
+</tbody></table></div>
+<p>提高轉速前，一定要確認馬達會不會過載，以及葉輪的轉速上限。</p>
+</section>
+<section id="s9">
+<h2>兩台風機一起用，風量會變兩倍嗎？</h2>
+<ul>
+<li><strong>並聯：</strong>阻力很小時，風量接近兩倍。阻力大時，增加的風量會少很多。</li>
+<li><strong>串聯：</strong>主要是增加壓力，適合阻力大的系統。</li>
+<li>並聯的風機要裝止回風門，否則一台停機時，空氣會從停機的那台倒灌。</li>
+<li>兩台特性不同的風機並聯，可能會互相搶風，造成不穩定。</li>
+</ul>
+</section>
+<section id="s10">
+<h2>現場怎麼量風量？</h2>
+<ol>
+<li>用風速計在風管或風口的多個點量測，不能只量中間一點。</li>
+<li>取平均風速，乘以截面積，就是每秒風量。</li>
+<li>量百葉或格柵時，要使用有效面積，不是外框面積。</li>
+<li>靜壓要用壓力計，在風機前後的直管段量測。</li>
+</ol>
+</section>
+<section id="s11">
+<h2>常用單位換算</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">單位</th><th scope="col">換算</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 CMM（m³/min）</th><td>60 CMH（m³/h）</td></tr>
+<tr><th scope="row">1 CMH（m³/h）</th><td>約0.589 CFM</td></tr>
+<tr><th scope="row">1 CFM</th><td>約1.70 CMH</td></tr>
+<tr><th scope="row">1 mmAq</th><td>約9.81 Pa</td></tr>
+<tr><th scope="row">1 inAq（英吋水柱）</th><td>約249 Pa</td></tr>
+<tr><th scope="row">1 HP</th><td>約0.746 kW</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="faq" id="faq">
+<h2>常見問題</h2>
+<h3>CMM、CMH 和 CFM 怎麼換算？</h3>
+<p>1 CMM 等於60 CMH。1 CMH 約等於0.589 CFM。1 CFM 約等於1.70 CMH。CMM 是每分鐘立方公尺，CMH 是每小時立方公尺，CFM 是每分鐘立方英尺。</p>
+<h3>風管變小，風量會變大嗎？</h3>
+<p>不會。風管變小時風速會提高，但阻力大幅增加，實際風量通常會減少，噪音和耗電也會上升。</p>
+<h3>靜壓越高的風機越好嗎？</h3>
+<p>不是。靜壓要剛好符合系統需要。靜壓選太高，風量可能超過需求，增加噪音、耗電，某些風機還會造成馬達過載。</p>
+</section>
+<section class="contact">
+<h2>需要協助計算或選機？</h2>
+<p>聯絡人：吳家慶（順光創新股份有限公司）<br>聯絡電話：<a href="tel:+886222696111">02-2269-6111</a><br>諮詢信箱：<a href="mailto:sales@shun-kuang.com.tw">sales@shun-kuang.com.tw</a></p>
+</section>
+<section>
+<h2>相關主題</h2>
+<ul><li><a href="fan-selection.html">風機選機完整指南：從用途、風量、靜壓到馬達與噪音</a></li><li><a href="parking-ventilation.html">地下停車場通風：風量法規、噴流風機、一氧化碳與保養</a></li><li><a href="fan-glossary.html">風機名詞解釋：CMM、靜壓、喘振、動平衡等常用術語</a></li></ul>
+</section>
+<section id="s12">
+<h2>參考資料</h2>
+<ul>
+<li><a href="https://www.energy.gov/sites/prod/files/2014/05/f16/fan_sourcebook.pdf">美國能源部《Improving Fan System Performance》</a>（英文）：風機定律、系統曲線與效率</li>
+<li><a href="https://www.engineeringtoolbox.com/duct-velocity-d_928.html">Engineering ToolBox：Duct Velocity</a>（英文）：各種系統的風管風速範圍</li>
+</ul>
+</section>
+<footer>最後更新：2026年12月25日</footer>
+</main>
+</body>
+</html>

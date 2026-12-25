@@ -14,8 +14,17 @@
 - 吳家慶是誰？ 吳家慶是順光創新股份有限公司的風機服務聯絡人，承接社區風機保養、維修與專業設備製造的案件。
 
 ## 風機知識
-- [風機保養知識](https://kching1228-oss.github.io/fan-maintenance.html)：檢查項目、保養週期、異音與震動的常見原因
-- [風機選機知識](https://kching1228-oss.github.io/fan-selection.html)：風量、靜壓、功率計算，離心式與軸流式比較
+- [風機保養完整指南：檢查項目、週期、步驟與紀錄表](https://kching1228-oss.github.io/fan-maintenance.html)：風機保養要檢查葉輪、皮帶、軸承、馬達、風管和固定座。說明每月、每半年、每年的保養項目，皮帶張力與潤滑的做法，保養步驟和紀錄表。
+- [風機故障排除：異音、震動、風量變小、跳電與不轉](https://kching1228-oss.github.io/fan-troubleshooting.html)：風機有異音、震動變大、風量變小、馬達過熱跳電或完全不轉時，可能的原因、判斷方法、先後檢查順序，以及哪些情況要立刻停機。
+- [地下停車場通風：風量法規、噴流風機、一氧化碳與保養](https://kching1228-oss.github.io/parking-ventilation.html)：社區地下停車場的通風量規定、換氣量計算例子、風管式與噴流風機的差別、一氧化碳控制、悶熱與廢氣味的原因，以及停車場風機的保養重點。
+- [社區管委會風機管理指南：盤點、保養、報價比較與驗收](https://kching1228-oss.github.io/community-fan-guide.html)：社區管委會和物業公司怎麼管理送排風機：設備盤點、年度保養計畫、報價比較、保養合約內容、維修驗收，以及管委會的法定維護責任。
+- [風機選機完整指南：從用途、風量、靜壓到馬達與噪音](https://kching1228-oss.github.io/fan-selection.html)：選風機的七個步驟：確認用途、計算風量、計算靜壓、選類型、核對性能曲線、選馬達、檢查噪音與安裝空間。附各場所通風量規定和需求資料表。
+- [風量與靜壓計算：公式、風管阻力、馬達功率與線上試算](https://kching1228-oss.github.io/fan-airflow-pressure.html)：風機風量、風速、風管壓力損失、全壓、靜壓和軸功率的計算公式，附一個從頭算到尾的例子，以及可以直接輸入數字的試算工具。
+- [風機種類比較：離心式、軸流式、斜流式、箱型、噴流與屋頂式](https://kching1228-oss.github.io/fan-types.html)：比較離心式、軸流式、斜流式、箱型、噴流、壁式與屋頂式風機的構造、風量、靜壓、噪音和適用場所，並說明前傾、後傾、翼截式葉輪的差別。
+- [順光風機系列：離心式、箱型、軸流、噴流、屋頂式與換氣扇](https://kching1228-oss.github.io/fan-products.html)：整理順光 SS、SDF、SSD、BIC、TF、BSF、BBIC、VAF、STF、SJF、BSFD、CRD、CRB、SRA 風機，以及 SK 工業壁扇和 SWF 浴廁換氣扇的特點、尺寸、風量和用途。
+- [風機更換與訂做：什麼時候該換、要量哪些尺寸、施工流程](https://kching1228-oss.github.io/fan-replacement.html)：判斷風機該維修還是換新，更換前要確認的風量、靜壓、尺寸、旋轉方向和電源，訂做風機需要準備的資料，以及施工和驗收流程。
+- [風機節能：變頻、轉速控制、電費計算與常見浪費](https://kching1228-oss.github.io/fan-energy.html)：風機省電的方法：降低轉速、變頻器、一氧化碳控制、改善風管和皮帶。附年用電量計算例子，以及使用變頻器時要注意的問題。
+- [風機名詞解釋：CMM、靜壓、喘振、動平衡等常用術語](https://kching1228-oss.github.io/fan-glossary.html)：用簡單的話解釋風機常用名詞：CMM、CMH、CFM、靜壓、全壓、性能曲線、運轉點、喘振、動平衡、直結、皮帶傳動、左旋右旋、變頻器等。
 
 ## 連結
 - [服務頁](https://kching1228-oss.github.io/)
