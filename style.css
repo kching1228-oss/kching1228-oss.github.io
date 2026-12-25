@@ -75,3 +75,4 @@ figcaption { color:var(--mute); font-size:.95rem; }
   section { break-inside:avoid; }
 }
 #conv input { width:7em; }
+.contact p + p { margin-top:8px; }
