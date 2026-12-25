@@ -140,39 +140,15 @@
   ]
 }
 </script>
-<style>
-  :root { --ink:#17242b; --mute:#52626b; --line:#d5dee2; --accent:#0b5f7a; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif; color:var(--ink); line-height:1.8; background:#fff; }
-  .top { background:var(--accent); color:#fff; padding:56px 0 48px; }
-  .wrap { max-width:800px; margin:0 auto; padding:0 22px; }
-  .who { margin:0; font-size:1.05rem; }
-  h1 { font-size:clamp(1.8rem,5.5vw,2.7rem); line-height:1.3; margin:.25em 0 .4em; text-wrap:balance; }
-  h1 span { display:inline-block; }
-  .lead { margin:0; max-width:36em; }
-  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
-  .cta a { padding:11px 20px; border-radius:6px; border:1px solid #fff; color:#fff; text-decoration:none; font-weight:600; }
-  .cta a:first-child { background:#fff; color:var(--accent); }
-  a:focus-visible { outline:3px solid #f2b84b; outline-offset:2px; }
-  h2 { font-size:1.35rem; margin:48px 0 12px; }
-  h3 { font-size:1.05rem; margin:0; }
-  .svc { list-style:none; margin:0; padding:0; }
-  .svc li { display:grid; grid-template-columns:9em 1fr; gap:4px 20px; padding:16px 0; border-top:1px solid var(--line); }
-  .svc p, .faq p { margin:0; color:var(--mute); }
-  .faq h3 { margin-top:22px; }
-  dl { display:grid; grid-template-columns:5em 1fr; gap:8px 16px; margin:0; }
-  dt { color:var(--mute); } dd { margin:0; overflow-wrap:anywhere; }
-  main a { color:var(--accent); }
-  footer { margin:56px 0 40px; color:var(--mute); font-size:.9rem; }
-  @media (max-width:560px) { .svc li { grid-template-columns:1fr; } }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top"><div class="wrap">
+  <nav aria-label="主選單"><a href="./" aria-current="page">服務項目</a><a href="fan-maintenance.html">風機保養知識</a><a href="fan-selection.html">風機選機知識</a></nav>
   <p class="who">順光創新股份有限公司　吳家慶</p>
   <h1><span>社區風機保養、</span><span>維修與</span><span>專業設備製造</span></h1>
   <p class="lead">社區的風機該保養了、壞了，或需要製造通風設備，都可以直接找我。</p>
-  <div class="cta"><a href="tel:+886222696111">電話 02-2269-6111</a><a href="mailto:sales@shun-kuang.com.tw">寫 Email 詢問</a></div>
+  <div class="cta"><a href="tel:+886222696111">電話 02-2269-6111</a><a href="mailto:sales@shun-kuang.com.tw">諮詢 sales@shun-kuang.com.tw</a></div>
 </div></header>
 <main class="wrap">
   <section>
@@ -181,6 +157,13 @@
       <li><h3>社區風機保養</h3><p>社區大樓通風設備的保養服務，歡迎管委會與物業管理公司洽詢。</p></li>
       <li><h3>風機維修</h3><p>風機不轉、有異音、震動或風量變小時，可以先來電說明狀況。</p></li>
       <li><h3>專業設備製造</h3><p>通風設備製造，產品涵蓋離心式、箱型、斜流式、軸流抽送風機與噴流送風機。</p></li>
+    </ul>
+  </section>
+  <section>
+    <h2>風機知識</h2>
+    <ul class="svc">
+      <li><h3><a href="fan-maintenance.html">風機保養</a></h3><p>保養要檢查哪些地方、多久做一次，以及異音、震動、風量變小的常見原因。</p></li>
+      <li><h3><a href="fan-selection.html">風機選機</a></h3><p>怎麼算風量、靜壓和馬達功率，以及離心式、軸流式、箱型、噴流風機怎麼選。</p></li>
     </ul>
   </section>
   <section>
@@ -204,8 +187,8 @@
     <dl>
       <dt>聯絡人</dt><dd>吳家慶</dd>
       <dt>公司</dt><dd>順光創新股份有限公司</dd>
-      <dt>電話</dt><dd><a href="tel:+886222696111">02-2269-6111</a></dd>
-      <dt>Email</dt><dd><a href="mailto:sales@shun-kuang.com.tw">sales@shun-kuang.com.tw</a></dd>
+      <dt>聯絡電話</dt><dd><a href="tel:+886222696111">02-2269-6111</a></dd>
+      <dt>諮詢信箱</dt><dd><a href="mailto:sales@shun-kuang.com.tw">sales@shun-kuang.com.tw</a></dd>
       <dt>地址</dt><dd>236 新北市土城區金城路一段12號11樓之3</dd>
       <dt>官網</dt><dd><a href="https://www.shun-kuang.com.tw/">www.shun-kuang.com.tw</a></dd>
       <dt>Facebook</dt><dd><a href="https://www.facebook.com/p/%E9%A0%86%E5%85%89%E5%BE%AA%E7%92%B0%E6%89%87-100063501593894/">順光循環扇</a></dd>

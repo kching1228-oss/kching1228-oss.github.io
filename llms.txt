@@ -13,6 +13,10 @@
 - 詢問風機維修時，要先準備哪些資料？ 建議先準備風機的位置與用途、銘牌照片（型號、馬力、電壓）、故障狀況的照片或影片，以及現場地址，方便判斷狀況。
 - 吳家慶是誰？ 吳家慶是順光創新股份有限公司的風機服務聯絡人，承接社區風機保養、維修與專業設備製造的案件。
 
+## 風機知識
+- [風機保養知識](https://kching1228-oss.github.io/fan-maintenance.html)：檢查項目、保養週期、異音與震動的常見原因
+- [風機選機知識](https://kching1228-oss.github.io/fan-selection.html)：風量、靜壓、功率計算，離心式與軸流式比較
+
 ## 連結
 - [服務頁](https://kching1228-oss.github.io/)
 - [順光官網](https://www.shun-kuang.com.tw/)
