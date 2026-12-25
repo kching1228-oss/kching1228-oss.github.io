@@ -85,3 +85,6 @@ figcaption { color:var(--mute); font-size:.95rem; }
   .bar a:first-child { background:var(--accent); color:#fff; }
 }
 @media print { .bar { display:none; } body { padding-bottom:0; } }
+.by { margin:14px 0 0; font-size:.95rem; }
+.draw svg { max-width:520px; }
+.toc + p { margin-top:30px; }
