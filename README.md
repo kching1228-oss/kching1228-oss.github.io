@@ -26,6 +26,7 @@
 - `style.css`：版面樣式
 - `llms.txt`：純文字摘要
 - `googlee6d436257cf35f42.html`：Google Search Console 驗證檔，不可刪除
+- `0ad4bdcd51f0ff989305c56a4399c818.txt`、`.github/workflows/indexnow.yml`：網頁更新後自動通知 Bing 等搜尋引擎
 - `robots.txt`、`sitemap.xml`：給搜尋引擎使用
 
 推送到 `main` 後，GitHub Pages 會自動更新網站。

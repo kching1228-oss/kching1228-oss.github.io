@@ -1,0 +1,39 @@
+# 網頁更新後，通知 Bing 等支援 IndexNow 的搜尋引擎。只送出有變更的公開網址。
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["*.html", ".github/workflows/indexnow.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: 等網站更新後送出網址
+        env:
+          SITE: https://kching1228-oss.github.io
+          KEY: 0ad4bdcd51f0ff989305c56a4399c818
+        run: |
+          set -euo pipefail
+          changed=$(git diff --name-only HEAD^ HEAD -- '*.html' .github/workflows/indexnow.yml || true)
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || grep -q indexnow.yml <<<"$changed"; then
+            urls=$(grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//')
+          else
+            urls=$(sed "/^google/d; s#^index.html\$##; s#^#$SITE/#" <<<"$changed")
+          fi
+          for i in $(seq 20); do
+            [ "$(curl -fsS "$SITE/$KEY.txt" || true)" = "$KEY" ] && break
+            sleep 10
+          done
+          sleep 60
+          jq -n --arg key "$KEY" --arg urls "$urls" \
+            '{host:"kching1228-oss.github.io", key:$key, urlList:($urls|split("\n")|map(select(length>0)))}' > body.json
+          cat body.json
+          code=$(curl -sS -o reply.txt -w '%{http_code}' -H 'Content-Type: application/json; charset=utf-8' --data @body.json https://api.indexnow.org/indexnow)
+          echo "IndexNow 回應：$code"; cat reply.txt
+          [ "$code" = 200 ] || [ "$code" = 202 ]
