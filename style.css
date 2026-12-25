@@ -46,7 +46,8 @@ main li { margin:5px 0; }
 .toc ul { margin:0; padding-left:1.1em; columns:2 300px; column-gap:32px; }
 main section { scroll-margin-top:16px; }
 main h3 { margin-top:26px; }
-.svc h3 { margin-top:0; }
+.svc h3, .svc h4 { margin:0; font-size:1.05rem; }
+h3.grp { margin:30px 0 10px; }
 .terms { grid-template-columns:9em 1fr; gap:12px 18px; }
 .terms dt { color:var(--ink); font-weight:600; }
 blockquote { margin:16px 0; padding:16px 20px; border:1px solid var(--line); border-radius:6px; }
@@ -56,7 +57,21 @@ figcaption { color:var(--mute); font-size:.95rem; }
 .calc fieldset { border:1px solid var(--line); border-radius:8px; padding:14px 18px 16px; margin:0 0 14px; display:flex; flex-wrap:wrap; gap:12px 18px; }
 .calc legend { font-weight:600; padding:0 6px; }
 .calc label { display:flex; flex-direction:column; font-size:.95rem; color:var(--mute); }
-.calc input { font:inherit; color:var(--ink); width:9em; padding:7px 10px; border:1px solid #8a9aa2; border-radius:5px; }
-.calc input:focus-visible { outline:3px solid #f2b84b; outline-offset:1px; }
+.calc input, .calc select, .calc textarea { font:inherit; color:var(--ink); width:9em; padding:7px 10px; border:1px solid #8a9aa2; border-radius:5px; background:#fff; }
+.calc input:focus-visible, .calc select:focus-visible, .calc textarea:focus-visible, .acts button:focus-visible { outline:3px solid #f2b84b; outline-offset:1px; }
 .calc output { flex-basis:100%; font-weight:600; }
 @media (max-width:560px) { .terms { grid-template-columns:1fr; gap:2px; } .terms dd { margin-bottom:12px; } }
+.calc select { width:auto; max-width:100%; height:2.75em; }
+.res { flex-basis:100%; margin:0; padding:0; list-style:none; columns:2 220px; column-gap:28px; }
+.res li { margin:0; padding:3px 0; break-inside:avoid; }
+.ask input { width:14em; max-width:100%; }
+.ask .wide { flex-basis:100%; }
+.ask textarea { width:100%; resize:vertical; }
+.acts button { font:inherit; font-weight:600; padding:10px 18px; margin:0 6px 8px 0; border-radius:6px; border:1px solid var(--accent); background:#fff; color:var(--accent); cursor:pointer; }
+.acts button[type=submit] { background:var(--accent); color:#fff; }
+@media print {
+  .top { background:none; color:#000; padding:0; }
+  .top nav, .toc, .acts, .cta { display:none; }
+  section { break-inside:avoid; }
+}
+#conv input { width:7em; }

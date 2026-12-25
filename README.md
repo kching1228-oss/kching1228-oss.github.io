@@ -14,6 +14,15 @@
 - `fan-replacement.html`：更換與訂做
 - `fan-energy.html`：風機節能
 - `fan-glossary.html`：名詞解釋
+- `unit-converter.html`：單位換算
+- `duct-size.html`：風管尺寸計算
+- `fan-speed.html`：轉速、皮帶輪與馬達電流
+- `room-ventilation.html`：換氣量計算
+- `bathroom-fan.html`：浴室換氣扇
+- `fan-noise.html`：風機噪音
+- `factory-ventilation.html`：工廠通風降溫
+- `smoke-exhaust-fan.html`：消防排煙風機
+- `inquiry.html`：維修與詢價需求單
 - `style.css`：版面樣式
 - `llms.txt`：純文字摘要
 - `googlee6d436257cf35f42.html`：Google Search Console 驗證檔，不可刪除

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>風管尺寸計算：風量對照表、風速建議、方管換算圓管｜順光創新</title>
+<meta name="description" content="輸入風量和風速，計算圓形與方形風管尺寸、摩擦損失和等效直徑，附風管尺寸與風量對照表、各場所建議風速。">
+<link rel="canonical" href="https://kching1228-oss.github.io/duct-size.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="風管尺寸計算：風量對照表、風速建議、方管換算圓管">
+<meta property="og:description" content="輸入風量和風速，計算圓形與方形風管尺寸、摩擦損失和等效直徑，附風管尺寸與風量對照表、各場所建議風速。">
+<meta property="og:url" content="https://kching1228-oss.github.io/duct-size.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://kching1228-oss.github.io/duct-size.html#article",
+   "headline": "風管尺寸計算：風量對照表、風速建議、方管換算圓管",
+   "description": "輸入風量和風速，計算圓形與方形風管尺寸、摩擦損失和等效直徑，附風管尺寸與風量對照表、各場所建議風速。",
+   "inLanguage": "zh-Hant-TW",
+   "url": "https://kching1228-oss.github.io/duct-size.html",
+   "mainEntityOfPage": "https://kching1228-oss.github.io/duct-size.html",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "author": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://kching1228-oss.github.io/#org",
+   "name": "順光創新股份有限公司",
+   "url": "https://www.shun-kuang.com.tw/",
+   "telephone": "+886-2-2269-6111",
+   "email": "sales@shun-kuang.com.tw"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "順光創新 吳家慶",
+     "item": "https://kching1228-oss.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "風管尺寸計算",
+     "item": "https://kching1228-oss.github.io/duct-size.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://kching1228-oss.github.io/duct-size.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "4吋風管可以通過多少風量？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "直徑約100 mm 的風管，風速4 m/s 時約113 m³/h，6 m/s 時約170 m³/h。住宅浴室換氣扇常用4吋風管。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "300×300 mm 的方管等於多大的圓管？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "等效直徑約328 mm。在相同風量下，兩者的摩擦損失相近。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "風管做大一點有壞處嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "風管越大，阻力和噪音越小，但材料費較高，也比較佔空間。輸送粉塵時風速不能太低，否則粉塵會沉積在管內。"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://kching1228-oss.github.io/duct-size.html#tool",
+   "name": "風管尺寸計算",
+   "url": "https://kching1228-oss.github.io/duct-size.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "JavaScript",
+   "isAccessibleForFree": true,
+   "inLanguage": "zh-Hant-TW",
+   "provider": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   }
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<nav aria-label="主選單"><a href="./">服務項目</a><a href="fan-maintenance.html">保養</a><a href="fan-troubleshooting.html">故障排除</a><a href="parking-ventilation.html">停車場通風</a><a href="fan-selection.html">選機</a><a href="unit-converter.html">單位換算</a><a href="fan-products.html">順光風機系列</a><a href="./#knowledge">全部主題</a></nav>
+<p class="who">順光創新股份有限公司　吳家慶</p>
+<h1><span>風管尺寸計算：</span><span>風量、風速與方圓管換算</span></h1>
+<p class="lead">先決定風速，再算出風管要多大。</p>
+</div></header>
+<main class="wrap">
+<nav class="toc" aria-label="本頁目錄"><h2>本頁內容</h2><ul><li><a href="#s1">風管尺寸試算</a></li><li><a href="#s2">風管尺寸怎麼算？</a></li><li><a href="#s3">圓形風管的風量對照表</a></li><li><a href="#s4">風速要選多少？</a></li><li><a href="#s5">方管怎麼換算成圓管？</a></li><li><a href="#s6">風管變小會怎樣？</a></li><li><a href="#s7">設計和施工時要注意</a></li><li><a href="#faq">常見問題</a></li></ul></nav>
+<section id="s1">
+<h2>風管尺寸試算</h2>
+<form class="calc" id="duct" onsubmit="return false">
+<fieldset><legend>1. 由風量和風速，算風管尺寸</legend>
+<label>風量（m³/h）<input id="d-q" type="number" min="0" step="any" value="3000"></label>
+<label>風速（m/s）<input id="d-v" type="number" min="0" step="any" value="6"></label>
+<output id="d-o1"></output></fieldset>
+<fieldset><legend>2. 檢查現有的方形風管（使用上面的風量）</legend>
+<label>長（mm）<input id="d-a" type="number" min="0" step="any" value="500"></label>
+<label>寬（mm）<input id="d-b" type="number" min="0" step="any" value="300"></label>
+<output id="d-o2"></output></fieldset>
+<fieldset><legend>3. 檢查現有的圓形風管（使用上面的風量）</legend>
+<label>直徑（mm）<input id="d-d" type="number" min="0" step="any" value="450"></label>
+<label>直管長度（m）<input id="d-l" type="number" min="0" step="any" value="20"></label>
+<output id="d-o3"></output></fieldset>
+</form>
+<script>
+(function(){
+  var g=function(i){return document.getElementById(i)},v=function(i){return parseFloat(g(i).value)};
+  var f=function(x,d){return x.toLocaleString("zh-TW",{maximumFractionDigits:d})};
+  var S=[100,125,150,200,250,300,350,400,450,500,550,600,650,700,750,800,900,1000,1100,1200,1400,1600];
+  var show=function(i,ok,t){g(i).textContent=ok?t():"請輸入大於 0 的數字"};
+  function run(){
+    var q=v("d-q")/3600,w=v("d-v"),a=v("d-a"),b=v("d-b"),d=v("d-d"),l=v("d-l");
+    show("d-o1",q>0&&w>0,function(){var A=q/w,D=Math.sqrt(4*A/Math.PI)*1000,s=S.filter(function(x){return x>=D})[0];
+      return "截面積約 "+f(A,3)+" m²，圓管直徑約 "+f(D,0)+" mm"+(s?"，可以選 "+s+" mm":"，建議分成多條風管")});
+    show("d-o2",q>0&&a>0&&b>0,function(){var e=1.3*Math.pow(a*b,0.625)/Math.pow(a+b,0.25);
+      return "風速約 "+f(q/(a*b/1e6),1)+" m/s，等效圓管直徑約 "+f(e,0)+" mm"+(Math.max(a,b)>4*Math.min(a,b)?"。長寬比超過 4，建議改得方一點":"")});
+    show("d-o3",q>0&&d>0&&l>0,function(){var u=q/(Math.PI*d*d/4e6),p=0.02*l/(d/1000)*0.6*u*u;
+      return "風速約 "+f(u,1)+" m/s，直管摩擦損失約 "+f(p,0)+" Pa（不含彎頭、濾網和百葉）"});
+  }
+  g("duct").addEventListener("input",run);run();
+})();
+</script>
+</section>
+<section id="s2">
+<h2>風管尺寸怎麼算？</h2>
+<p class="formula"><strong>風管截面積（m²）＝ 風量（m³/h）÷ 3,600 ÷ 風速（m/s）</strong></p>
+<p class="formula"><strong>圓管直徑（m）＝ √（4 × 截面積 ÷ π）</strong></p>
+<p>例如風量3,000 m³/h，風速選6 m/s，截面積是0.139 m²，圓管直徑約420 mm，可以選450 mm 的風管。</p>
+</section>
+<section id="s3">
+<h2>圓形風管的風量對照表</h2>
+<p>單位是 m³/h。先找風管直徑，再對照風速。</p>
+<div class="table"><table>
+<thead><tr><th scope="col">直徑</th><th scope="col">4 m/s</th><th scope="col">6 m/s</th><th scope="col">8 m/s</th><th scope="col">10 m/s</th></tr></thead>
+<tbody>
+<tr><th scope="row">100 mm</th><td>113</td><td>170</td><td>226</td><td>283</td></tr>
+<tr><th scope="row">125 mm</th><td>177</td><td>265</td><td>353</td><td>442</td></tr>
+<tr><th scope="row">150 mm</th><td>254</td><td>382</td><td>509</td><td>636</td></tr>
+<tr><th scope="row">200 mm</th><td>452</td><td>679</td><td>905</td><td>1,130</td></tr>
+<tr><th scope="row">250 mm</th><td>707</td><td>1,060</td><td>1,410</td><td>1,770</td></tr>
+<tr><th scope="row">300 mm</th><td>1,020</td><td>1,530</td><td>2,040</td><td>2,540</td></tr>
+<tr><th scope="row">350 mm</th><td>1,390</td><td>2,080</td><td>2,770</td><td>3,460</td></tr>
+<tr><th scope="row">400 mm</th><td>1,810</td><td>2,710</td><td>3,620</td><td>4,520</td></tr>
+<tr><th scope="row">450 mm</th><td>2,290</td><td>3,440</td><td>4,580</td><td>5,730</td></tr>
+<tr><th scope="row">500 mm</th><td>2,830</td><td>4,240</td><td>5,650</td><td>7,070</td></tr>
+<tr><th scope="row">600 mm</th><td>4,070</td><td>6,110</td><td>8,140</td><td>10,200</td></tr>
+<tr><th scope="row">700 mm</th><td>5,540</td><td>8,310</td><td>11,100</td><td>13,900</td></tr>
+<tr><th scope="row">800 mm</th><td>7,240</td><td>10,900</td><td>14,500</td><td>18,100</td></tr>
+<tr><th scope="row">900 mm</th><td>9,160</td><td>13,700</td><td>18,300</td><td>22,900</td></tr>
+<tr><th scope="row">1000 mm</th><td>11,300</td><td>17,000</td><td>22,600</td><td>28,300</td></tr>
+</tbody></table></div>
+<p>舊風管要換大一點的風機時，先用這張表檢查風速。風速太高，噪音和阻力都會明顯增加。</p>
+</section>
+<section id="s4">
+<h2>風速要選多少？</h2>
+<p>低速風管的常見範圍，依場所對安靜的要求不同：</p>
+<div class="table"><table>
+<thead><tr><th scope="col">場所</th><th scope="col">主風管</th><th scope="col">支風管</th></tr></thead>
+<tbody>
+<tr><th scope="row">住宅</th><td>約5 m/s</td><td>約3 m/s</td></tr>
+<tr><th scope="row">禮堂、教堂、戲院</th><td>約6.5 m/s</td><td>約5 m/s</td></tr>
+<tr><th scope="row">病房、旅館客房</th><td>約7.5 m/s</td><td>約6 m/s</td></tr>
+<tr><th scope="row">辦公室、會議室、餐廳、商店</th><td>約10 m/s</td><td>約8 m/s</td></tr>
+<tr><th scope="row">工業場所</th><td>約15 m/s</td><td>約11 m/s</td></tr>
+</tbody></table></div>
+<p>這是供風管的參考值，整理自 <a href="https://www.engineeringtoolbox.com/duct-velocity-d_928.html">Engineering ToolBox</a>。想要更安靜或更省電，就選低一點的風速。輸送粉塵的風管相反，風速太低時粉塵會沉積，要另外設計。</p>
+</section>
+<section id="s5">
+<h2>方管怎麼換算成圓管？</h2>
+<p class="formula"><strong>等效直徑 ＝ 1.30 ×（長 × 寬）^0.625 ÷（長 ＋ 寬）^0.25</strong></p>
+<p>等效直徑的意思是：在相同風量下，摩擦損失相同的圓管直徑。單位都用 mm。</p>
+<div class="table"><table>
+<thead><tr><th scope="col">方管（mm）</th><th scope="col">等效圓管直徑（mm）</th></tr></thead>
+<tbody>
+<tr><th scope="row">150×150</th><td>約164</td></tr>
+<tr><th scope="row">200×150</th><td>約189</td></tr>
+<tr><th scope="row">200×200</th><td>約219</td></tr>
+<tr><th scope="row">300×200</th><td>約266</td></tr>
+<tr><th scope="row">300×300</th><td>約328</td></tr>
+<tr><th scope="row">400×200</th><td>約305</td></tr>
+<tr><th scope="row">400×300</th><td>約378</td></tr>
+<tr><th scope="row">400×400</th><td>約437</td></tr>
+<tr><th scope="row">500×300</th><td>約420</td></tr>
+<tr><th scope="row">500×500</th><td>約547</td></tr>
+<tr><th scope="row">600×300</th><td>約457</td></tr>
+<tr><th scope="row">600×400</th><td>約533</td></tr>
+<tr><th scope="row">600×600</th><td>約656</td></tr>
+<tr><th scope="row">800×400</th><td>約609</td></tr>
+<tr><th scope="row">800×600</th><td>約755</td></tr>
+<tr><th scope="row">1000×500</th><td>約762</td></tr>
+<tr><th scope="row">1000×1000</th><td>約1093</td></tr>
+</tbody></table></div>
+<p>方管的長邊最好不要超過短邊的4倍。太扁的風管，用料多、阻力大，也比較容易震動發出聲音。</p>
+</section>
+<section id="s6">
+<h2>風管變小會怎樣？</h2>
+<p>同樣的風量，直徑縮小一點，影響就很大：</p>
+<div class="table"><table>
+<thead><tr><th scope="col">風量3,000 m³/h</th><th scope="col">風速</th><th scope="col">每公尺直管的摩擦損失</th></tr></thead>
+<tbody>
+<tr><th scope="row">直徑450 mm</th><td>約5.2 m/s</td><td>約0.7 Pa</td></tr>
+<tr><th scope="row">直徑400 mm</th><td>約6.6 m/s</td><td>約1.3 Pa</td></tr>
+<tr><th scope="row">直徑350 mm</th><td>約8.7 m/s</td><td>約2.6 Pa</td></tr>
+<tr><th scope="row">直徑300 mm</th><td>約11.8 m/s</td><td>約5.6 Pa</td></tr>
+</tbody></table></div>
+<p>摩擦損失大約和直徑的5次方成反比，所以多出來的管徑非常值得。</p>
+</section>
+<section id="s7">
+<h2>設計和施工時要注意</h2>
+<ol>
+<li><strong>彎頭用大半徑。</strong>空間不夠、只能做直角彎時，要裝導流片。</li>
+<li><strong>風機出口先接一段直管。</strong>出口馬上轉彎，風量和噪音都會變差。</li>
+<li><strong>軟管要拉直。</strong>軟管擠在一起或急彎，阻力會增加很多，長度也越短越好。</li>
+<li><strong>接縫要密封。</strong>漏風等於白白耗電。</li>
+<li><strong>變徑要漸變。</strong>不要直接從大管突然變成小管。</li>
+<li><strong>留檢修口。</strong>風門、濾網和防火閘門旁邊，都要能打開檢查。</li>
+<li><strong>不要任意穿過防火牆。</strong>風管貫穿防火區劃時，要依法規設置防火閘門。</li>
+</ol>
+</section>
+
+<section class="faq" id="faq">
+<h2>常見問題</h2>
+<h3>4吋風管可以通過多少風量？</h3>
+<p>直徑約100 mm 的風管，風速4 m/s 時約113 m³/h，6 m/s 時約170 m³/h。住宅浴室換氣扇常用4吋風管。</p>
+<h3>300×300 mm 的方管等於多大的圓管？</h3>
+<p>等效直徑約328 mm。在相同風量下，兩者的摩擦損失相近。</p>
+<h3>風管做大一點有壞處嗎？</h3>
+<p>風管越大，阻力和噪音越小，但材料費較高，也比較佔空間。輸送粉塵時風速不能太低，否則粉塵會沉積在管內。</p>
+</section>
+<section class="contact">
+<h2>風管和風機要一起確認？</h2>
+<p>聯絡人：吳家慶（順光創新股份有限公司）<br>聯絡電話：<a href="tel:+886222696111">02-2269-6111</a><br>諮詢信箱：<a href="mailto:sales@shun-kuang.com.tw">sales@shun-kuang.com.tw</a><br><a href="inquiry.html">填寫維修與詢價需求單</a></p>
+</section>
+<section>
+<h2>相關主題</h2>
+<ul><li><a href="fan-airflow-pressure.html">風量與靜壓計算：公式、風管阻力、馬達功率與線上試算</a></li><li><a href="unit-converter.html">風機單位換算：風量 CMM、CMH、CFM，靜壓 mmAq、Pa、inAq</a></li><li><a href="fan-noise.html">風機噪音：幾分貝算超標、分貝計算與改善方法</a></li><li><a href="fan-selection.html">風機選機完整指南：從用途、風量、靜壓到馬達與噪音</a></li></ul>
+</section>
+<section id="s8">
+<h2>參考資料</h2>
+<ul>
+<li><a href="https://www.engineeringtoolbox.com/duct-velocity-d_928.html">Engineering ToolBox：Duct Velocity</a>（英文）</li>
+<li><a href="https://engineeringtoolbox.com/equivalent-diameter-d_205.html">Engineering ToolBox：Equivalent Diameter</a>（英文）</li>
+</ul>
+</section>
+<footer>最後更新：2026年12月25日</footer>
+</main>
+</body>
+</html>

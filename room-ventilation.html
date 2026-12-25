@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>換氣量計算：輸入坪數，查各場所需要多少風量｜順光創新</title>
+<meta name="description" content="輸入坪數、高度和場所，計算需要的換氣風量。附辦公室、餐廳、廚房、廁所、健身房和停車場的法規通風量與換氣次數表。">
+<link rel="canonical" href="https://kching1228-oss.github.io/room-ventilation.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="換氣量計算：輸入坪數，查各場所需要多少風量">
+<meta property="og:description" content="輸入坪數、高度和場所，計算需要的換氣風量。附辦公室、餐廳、廚房、廁所、健身房和停車場的法規通風量與換氣次數表。">
+<meta property="og:url" content="https://kching1228-oss.github.io/room-ventilation.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://kching1228-oss.github.io/room-ventilation.html#article",
+   "headline": "換氣量計算：輸入坪數，查各場所需要多少風量",
+   "description": "輸入坪數、高度和場所，計算需要的換氣風量。附辦公室、餐廳、廚房、廁所、健身房和停車場的法規通風量與換氣次數表。",
+   "inLanguage": "zh-Hant-TW",
+   "url": "https://kching1228-oss.github.io/room-ventilation.html",
+   "mainEntityOfPage": "https://kching1228-oss.github.io/room-ventilation.html",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "author": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://kching1228-oss.github.io/#org",
+   "name": "順光創新股份有限公司",
+   "url": "https://www.shun-kuang.com.tw/",
+   "telephone": "+886-2-2269-6111",
+   "email": "sales@shun-kuang.com.tw"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "順光創新 吳家慶",
+     "item": "https://kching1228-oss.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "換氣量計算",
+     "item": "https://kching1228-oss.github.io/room-ventilation.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://kching1228-oss.github.io/room-ventilation.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "10坪的空間需要多大的排風扇？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "要看用途。以高3公尺、每小時換氣6次計算，10坪約需要595 m³/h，也就是約9.9 CMM。廚房或廁所需要的次數更多。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "換氣次數是什麼？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "一小時內把整個空間的空氣換過幾次。換氣次數乘以空間體積，就是每小時需要的風量。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "風量算出來後，可以直接照型錄的最大風量選嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不行。型錄的最大風量通常是沒有風管和阻力時的數字。接上風管、百葉和濾網後會變小，要用靜壓和性能曲線確認。"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://kching1228-oss.github.io/room-ventilation.html#tool",
+   "name": "換氣量計算",
+   "url": "https://kching1228-oss.github.io/room-ventilation.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "JavaScript",
+   "isAccessibleForFree": true,
+   "inLanguage": "zh-Hant-TW",
+   "provider": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   }
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<nav aria-label="主選單"><a href="./">服務項目</a><a href="fan-maintenance.html">保養</a><a href="fan-troubleshooting.html">故障排除</a><a href="parking-ventilation.html">停車場通風</a><a href="fan-selection.html">選機</a><a href="unit-converter.html">單位換算</a><a href="fan-products.html">順光風機系列</a><a href="./#knowledge">全部主題</a></nav>
+<p class="who">順光創新股份有限公司　吳家慶</p>
+<h1><span>換氣量計算：</span><span>幾坪需要多少風量</span></h1>
+<p class="lead">選好場所、輸入坪數，就能知道大約需要多少風量。</p>
+</div></header>
+<main class="wrap">
+<nav class="toc" aria-label="本頁目錄"><h2>本頁內容</h2><ul><li><a href="#s1">換氣量試算</a></li><li><a href="#s2">換氣量有三種算法</a></li><li><a href="#s3">法規的最低通風量</a></li><li><a href="#s4">換氣次數對照表</a></li><li><a href="#s5">用人數怎麼算？</a></li><li><a href="#s6">計算例子</a></li><li><a href="#s7">有排風，也要有進風</a></li><li><a href="#faq">常見問題</a></li></ul></nav>
+<section id="s1">
+<h2>換氣量試算</h2>
+<form class="calc" id="room" onsubmit="return false">
+<fieldset><legend>輸入空間資料</legend>
+<label>場所<select id="r-t">
+<option data-a="10" data-n="6">辦公室</option>
+<option data-a="15" data-n="12">會議室</option>
+<option data-a="25">營業用餐廳</option>
+<option data-a="60" data-n="15">營業用廚房</option>
+<option data-a="35" data-n="15">非營業用廚房</option>
+<option data-a="20" data-n="8">住宅浴室</option>
+<option data-a="30" data-n="10">公共廁所</option>
+<option data-n="6">教室</option>
+<option data-n="8">體育館、健身房</option>
+<option data-a="25">停車場</option>
+<option data-n="6">一般作業工場</option>
+<option data-n="20">發電機室、變電室</option>
+</select></label>
+<label>面積<input id="r-a" type="number" min="0" step="any" value="30"></label>
+<label>單位<select id="r-u"><option value="3.305785">坪</option><option value="1">m²</option></select></label>
+<label>高度（m）<input id="r-h" type="number" min="0" step="any" value="3"></label>
+<label>人數（可不填）<input id="r-p" type="number" min="0" step="1"></label>
+<ul class="res" id="r-o" aria-live="polite"></ul></fieldset>
+</form>
+<script>
+(function(){
+  var g=function(i){return document.getElementById(i)},v=function(i){return parseFloat(g(i).value)};
+  var f=function(x,d){return x.toLocaleString("zh-TW",{maximumFractionDigits:d})};
+  function run(){
+    var o=g("r-t").selectedOptions[0],m=v("r-a")*parseFloat(g("r-u").value),h=v("r-h"),p=v("r-p")||0,R=[],x=0;
+    if(!(m>0&&h>0)){R=["請輸入大於 0 的面積和高度"]}
+    else{
+      var add=function(t,q){R.push(t+"：約 "+f(q,0)+" m³/h");x=Math.max(x,q)};
+      if(o.dataset.a)add("法規面積（"+o.dataset.a+" m³/m²·h）",m*o.dataset.a);
+      if(o.dataset.n)add("換氣次數（每小時 "+o.dataset.n+" 次）",m*h*o.dataset.n);
+      if(p>0)add("人數（每人 20 m³/h）",p*20);
+      R.push("建議至少 "+f(x,0)+" m³/h（"+f(x/60,1)+" CMM，"+f(x*0.5886,0)+" CFM）");
+    }
+    g("r-o").textContent="";
+    R.forEach(function(t,i){var l=document.createElement("li"),b=document.createElement(i===R.length-1?"strong":"span");b.textContent=t;l.appendChild(b);g("r-o").appendChild(l)});
+  }
+  g("room").addEventListener("input",run);run();
+})();
+</script>
+<p>結果是初步估算。停車場超過500平方公尺，或有大量油煙、熱氣和有害氣體時，請由專業人員確認。</p>
+</section>
+<section id="s2">
+<h2>換氣量有三種算法</h2>
+<ol>
+<li><strong>用面積算。</strong>建築法規對不同場所訂有每平方公尺的最低通風量。</li>
+<li><strong>用換氣次數算。</strong>看一小時要把整個空間的空氣換幾次。</li>
+<li><strong>用人數算。</strong>適合人多的教室、會議室和辦公室。</li>
+</ol>
+<p>三種都算算看，取最大的數字。有大量熱氣、油煙或粉塵時，還要依發熱量或污染源另外計算。</p>
+</section>
+<section id="s3">
+<h2>法規的最低通風量</h2>
+<p><a href="https://lawplayer.com/article/6438f5f0e800e5f0b933df49">《建築技術規則建築設備編》第102條</a>規定，使用機械通風時，每平方公尺樓地板每小時的通風量：</p>
+<div class="table"><table>
+<thead><tr><th scope="col">場所</th><th scope="col">最低通風量（m³/m²·h）</th><th scope="col">每坪約</th></tr></thead>
+<tbody>
+<tr><th scope="row">辦公室</th><td>10</td><td>33 m³/h</td></tr>
+<tr><th scope="row">會議室、百貨商場</th><td>15</td><td>50 m³/h</td></tr>
+<tr><th scope="row">住宅的浴室或廁所</th><td>20</td><td>66 m³/h</td></tr>
+<tr><th scope="row">營業用餐廳、汽車庫</th><td>25</td><td>83 m³/h</td></tr>
+<tr><th scope="row">公共浴室或廁所</th><td>30</td><td>99 m³/h</td></tr>
+<tr><th scope="row">非營業用廚房、蓄電池間</th><td>35</td><td>116 m³/h</td></tr>
+<tr><th scope="row">營業用廚房</th><td>60</td><td>198 m³/h</td></tr>
+</tbody></table></div>
+</section>
+<section id="s4">
+<h2>換氣次數對照表</h2>
+<p>下面用天花板高3公尺計算，單位是 m³/h：</p>
+<div class="table"><table>
+<thead><tr><th scope="col">坪數</th><th scope="col">6次</th><th scope="col">8次</th><th scope="col">10次</th><th scope="col">12次</th><th scope="col">15次</th><th scope="col">20次</th></tr></thead>
+<tbody>
+<tr><th scope="row">3坪</th><td>179</td><td>238</td><td>298</td><td>357</td><td>446</td><td>595</td></tr>
+<tr><th scope="row">5坪</th><td>298</td><td>397</td><td>496</td><td>595</td><td>744</td><td>992</td></tr>
+<tr><th scope="row">10坪</th><td>595</td><td>793</td><td>992</td><td>1,190</td><td>1,490</td><td>1,980</td></tr>
+<tr><th scope="row">20坪</th><td>1,190</td><td>1,590</td><td>1,980</td><td>2,380</td><td>2,980</td><td>3,970</td></tr>
+<tr><th scope="row">30坪</th><td>1,790</td><td>2,380</td><td>2,980</td><td>3,570</td><td>4,460</td><td>5,950</td></tr>
+<tr><th scope="row">50坪</th><td>2,980</td><td>3,970</td><td>4,960</td><td>5,950</td><td>7,440</td><td>9,920</td></tr>
+<tr><th scope="row">100坪</th><td>5,950</td><td>7,930</td><td>9,920</td><td>11,900</td><td>14,900</td><td>19,800</td></tr>
+</tbody></table></div>
+<p>順光屋頂式通風機型錄建議的次數：事務室、教室、病房和一般作業工場6次，浴室和體育館8次，廁所10次，會議室12次，廚房15到20次，塗裝室和發電變電室20次。</p>
+</section>
+<section id="s5">
+<h2>用人數怎麼算？</h2>
+<p>順光官網建議，每人每小時約需要20 m³的新鮮空氣。例如30人的教室：30 × 20 ＝ 600 m³/h。</p>
+<p>辦公室和工廠的雇主，還要符合<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009">《職業安全衛生設施規則》第312條</a>：</p>
+<div class="table"><table>
+<thead><tr><th scope="col">每位勞工佔有的空間</th><th scope="col">每人每分鐘的新鮮空氣</th><th scope="col">換成每小時</th></tr></thead>
+<tbody>
+<tr><th scope="row">未滿5.7 m³</th><td>0.6 m³以上</td><td>36 m³/h</td></tr>
+<tr><th scope="row">5.7到未滿14.2 m³</th><td>0.4 m³以上</td><td>24 m³/h</td></tr>
+<tr><th scope="row">14.2到未滿28.3 m³</th><td>0.3 m³以上</td><td>18 m³/h</td></tr>
+<tr><th scope="row">28.3 m³以上</th><td>0.14 m³以上</td><td>8.4 m³/h</td></tr>
+</tbody></table></div>
+<p>計算每人空間時，高度超過4公尺的部分不算。</p>
+</section>
+<section id="s6">
+<h2>計算例子</h2>
+<p>10坪、高3公尺的營業餐廳，坐滿30人：</p>
+<div class="table"><table>
+<thead><tr><th scope="col">算法</th><th scope="col">計算</th><th scope="col">結果</th></tr></thead>
+<tbody>
+<tr><th scope="row">面積</th><td>33.1 m² × 25</td><td>約826 m³/h</td></tr>
+<tr><th scope="row">人數</th><td>30人 × 20</td><td>600 m³/h</td></tr>
+</tbody></table></div>
+<p>取較大的826 m³/h，約13.8 CMM。如果有開放式廚房或火鍋、燒烤，油煙罩要另外計算。</p>
+</section>
+<section id="s7">
+<h2>有排風，也要有進風</h2>
+<p>只裝排風機、門窗緊閉時，空氣進不來，風量會變小，門也會變得不好開。至少要留進風口，或另外裝送風機。</p>
+<ul>
+<li>進風口離排風口遠一點，避免剛進來的空氣馬上被抽走。</li>
+<li>進風口避開停車場出口、廚房排煙口和垃圾間。</li>
+<li>冷氣房大量換氣會增加冷氣負擔，可以考慮全熱交換器。</li>
+</ul>
+</section>
+
+<section class="faq" id="faq">
+<h2>常見問題</h2>
+<h3>10坪的空間需要多大的排風扇？</h3>
+<p>要看用途。以高3公尺、每小時換氣6次計算，10坪約需要595 m³/h，也就是約9.9 CMM。廚房或廁所需要的次數更多。</p>
+<h3>換氣次數是什麼？</h3>
+<p>一小時內把整個空間的空氣換過幾次。換氣次數乘以空間體積，就是每小時需要的風量。</p>
+<h3>風量算出來後，可以直接照型錄的最大風量選嗎？</h3>
+<p>不行。型錄的最大風量通常是沒有風管和阻力時的數字。接上風管、百葉和濾網後會變小，要用靜壓和性能曲線確認。</p>
+</section>
+<section class="contact">
+<h2>知道風量後，想確認要用哪一種風機？</h2>
+<p>聯絡人：吳家慶（順光創新股份有限公司）<br>聯絡電話：<a href="tel:+886222696111">02-2269-6111</a><br>諮詢信箱：<a href="mailto:sales@shun-kuang.com.tw">sales@shun-kuang.com.tw</a><br><a href="inquiry.html">填寫維修與詢價需求單</a></p>
+</section>
+<section>
+<h2>相關主題</h2>
+<ul><li><a href="fan-selection.html">風機選機完整指南：從用途、風量、靜壓到馬達與噪音</a></li><li><a href="parking-ventilation.html">地下停車場通風：風量法規、噴流風機、一氧化碳與保養</a></li><li><a href="factory-ventilation.html">工廠通風降溫：換氣量計算、排風方式與風機選擇</a></li><li><a href="bathroom-fan.html">浴室換氣扇選購與更換：坪數、風量、開孔尺寸、不吸風原因</a></li></ul>
+</section>
+<section id="s8">
+<h2>參考資料</h2>
+<ul>
+<li><a href="https://lawplayer.com/article/6438f5f0e800e5f0b933df49">《建築技術規則建築設備編》第102條</a></li>
+<li><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009">《職業安全衛生設施規則》</a>第309條、第311條、第312條</li>
+<li><a href="https://www.shun-kuang.com.tw/service/faqs">順光官網：常見問題</a></li>
+<li>順光屋頂式通風機型錄：換氣次數</li>
+</ul>
+</section>
+<footer>最後更新：2026年12月25日</footer>
+</main>
+</body>
+</html>

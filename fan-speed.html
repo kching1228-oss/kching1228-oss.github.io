@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>風機轉速計算：馬達極數、皮帶輪尺寸、皮帶長度與馬達電流｜順光創新</title>
+<meta name="description" content="計算皮帶輪比、風機轉速、皮帶長度和馬達電流，附2極、4極、6極、8極馬達轉速表，以及調整轉速後的風量、壓力和功率變化。">
+<link rel="canonical" href="https://kching1228-oss.github.io/fan-speed.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="風機轉速計算：馬達極數、皮帶輪尺寸、皮帶長度與馬達電流">
+<meta property="og:description" content="計算皮帶輪比、風機轉速、皮帶長度和馬達電流，附2極、4極、6極、8極馬達轉速表，以及調整轉速後的風量、壓力和功率變化。">
+<meta property="og:url" content="https://kching1228-oss.github.io/fan-speed.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://kching1228-oss.github.io/fan-speed.html#article",
+   "headline": "風機轉速計算：馬達極數、皮帶輪尺寸、皮帶長度與馬達電流",
+   "description": "計算皮帶輪比、風機轉速、皮帶長度和馬達電流，附2極、4極、6極、8極馬達轉速表，以及調整轉速後的風量、壓力和功率變化。",
+   "inLanguage": "zh-Hant-TW",
+   "url": "https://kching1228-oss.github.io/fan-speed.html",
+   "mainEntityOfPage": "https://kching1228-oss.github.io/fan-speed.html",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "author": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://kching1228-oss.github.io/#org",
+   "name": "順光創新股份有限公司",
+   "url": "https://www.shun-kuang.com.tw/",
+   "telephone": "+886-2-2269-6111",
+   "email": "sales@shun-kuang.com.tw"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "順光創新 吳家慶",
+     "item": "https://kching1228-oss.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "風機轉速計算",
+     "item": "https://kching1228-oss.github.io/fan-speed.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://kching1228-oss.github.io/fan-speed.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "4極馬達的轉速是多少？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "台灣使用60 Hz，4極馬達的同步轉速是1,800 rpm，滿載時約1,700到1,770 rpm。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "想讓風機轉快一點，要換哪個皮帶輪？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以把馬達輪換大，或把風機輪換小。但轉速提高10%，功率約增加33%，要先確認馬達不會過載，而且沒有超過葉輪的轉速上限。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "5馬力三相220 V 馬達的電流大約多少？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用效率85%、功率因數0.80估算，約14.4 A。實際數值請看馬達銘牌。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "50 Hz 的風機可以用在60 Hz 嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "轉速會提高約20%，功率約增加73%，很可能過載。使用前要先請原廠確認。"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://kching1228-oss.github.io/fan-speed.html#tool",
+   "name": "風機轉速計算",
+   "url": "https://kching1228-oss.github.io/fan-speed.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "JavaScript",
+   "isAccessibleForFree": true,
+   "inLanguage": "zh-Hant-TW",
+   "provider": {
+    "@id": "https://kching1228-oss.github.io/#org"
+   }
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<nav aria-label="主選單"><a href="./">服務項目</a><a href="fan-maintenance.html">保養</a><a href="fan-troubleshooting.html">故障排除</a><a href="parking-ventilation.html">停車場通風</a><a href="fan-selection.html">選機</a><a href="unit-converter.html">單位換算</a><a href="fan-products.html">順光風機系列</a><a href="./#knowledge">全部主題</a></nav>
+<p class="who">順光創新股份有限公司　吳家慶</p>
+<h1><span>風機轉速計算：</span><span>皮帶輪、皮帶與馬達電流</span></h1>
+<p class="lead">換皮帶輪、調整風量或核對馬達電流時，可以用這一頁計算。</p>
+</div></header>
+<main class="wrap">
+<nav class="toc" aria-label="本頁目錄"><h2>本頁內容</h2><ul><li><a href="#s1">轉速和電流試算</a></li><li><a href="#s2">馬達極數和轉速</a></li><li><a href="#s3">皮帶輪怎麼配？</a></li><li><a href="#s4">換皮帶輪之前，先算這三個數字</a></li><li><a href="#s5">皮帶長度怎麼算？</a></li><li><a href="#s6">馬達電流怎麼算？</a></li><li><a href="#s7">量到的電流代表什麼？</a></li><li><a href="#faq">常見問題</a></li></ul></nav>
+<section id="s1">
+<h2>轉速和電流試算</h2>
+<form class="calc" id="spd" onsubmit="return false">
+<fieldset><legend>1. 皮帶輪和皮帶長度</legend>
+<label>馬達轉速（rpm）<input id="p-n" type="number" min="0" step="any" value="1750"></label>
+<label>馬達輪直徑（mm）<input id="p-d" type="number" min="0" step="any" value="150"></label>
+<label>風機輪直徑（mm）<input id="p-D" type="number" min="0" step="any" value="300"></label>
+<label>兩軸中心距離（mm）<input id="p-c" type="number" min="0" step="any" value="600"></label>
+<output id="p-o1"></output></fieldset>
+<fieldset><legend>2. 改變轉速後會怎樣</legend>
+<label>原來的轉速（rpm）<input id="p-a" type="number" min="0" step="any" value="800"></label>
+<label>新的轉速（rpm）<input id="p-b" type="number" min="0" step="any" value="900"></label>
+<output id="p-o2"></output></fieldset>
+<fieldset><legend>3. 估算馬達電流</legend>
+<label>馬力（HP）<input id="p-h" type="number" min="0" step="any" value="5"></label>
+<label>電源<select id="p-p"><option value="1.7320508">三相</option><option value="1">單相</option></select></label>
+<label>電壓（V）<input id="p-v" type="number" min="0" step="any" value="220"></label>
+<label>效率（%）<input id="p-e" type="number" min="1" max="100" step="any" value="85"></label>
+<label>功率因數<input id="p-f" type="number" min="0.1" max="1" step="any" value="0.8"></label>
+<output id="p-o3"></output></fieldset>
+</form>
+<script>
+(function(){
+  var g=function(i){return document.getElementById(i)},v=function(i){return parseFloat(g(i).value)};
+  var f=function(x,d){return x.toLocaleString("zh-TW",{maximumFractionDigits:d})};
+  var show=function(i,ok,t){g(i).textContent=ok?t():"請檢查輸入的數字"};
+  function run(){
+    var n=v("p-n"),d=v("p-d"),D=v("p-D"),c=v("p-c"),r=v("p-b")/v("p-a");
+    show("p-o1",n>0&&d>0&&D>0&&c>(d+D)/2,function(){var L=2*c+Math.PI/2*(D+d)+Math.pow(D-d,2)/(4*c);
+      return "風機轉速約 "+f(n*d/D,0)+" rpm，皮帶長度約 "+f(L,0)+" mm（"+f(L/25.4,1)+" 吋）"});
+    show("p-o2",r>0&&isFinite(r),function(){return "風量變成 "+f(r*100,1)+"%，壓力變成 "+f(r*r*100,1)+"%，功率變成 "+f(r*r*r*100,1)+"%"+(r>1?"。提高轉速前，請先確認馬達和葉輪能承受":"")});
+    var h=v("p-h"),V=v("p-v"),e=v("p-e"),pf=v("p-f");
+    show("p-o3",h>0&&V>0&&e>0&&e<=100&&pf>0&&pf<=1,function(){return "滿載電流約 "+f(h*745.7/(parseFloat(g("p-p").value)*V*e/100*pf),1)+" A，實際以銘牌為準"});
+  }
+  g("spd").addEventListener("input",run);run();
+})();
+</script>
+</section>
+<section id="s2">
+<h2>馬達極數和轉速</h2>
+<p class="formula"><strong>同步轉速（rpm）＝ 120 × 頻率（Hz）÷ 極數</strong></p>
+<div class="table"><table>
+<thead><tr><th scope="col">極數</th><th scope="col">60 Hz 同步轉速</th><th scope="col">60 Hz 滿載轉速（約）</th><th scope="col">50 Hz 同步轉速</th></tr></thead>
+<tbody>
+<tr><th scope="row">2極（2P）</th><td>3,600</td><td>3,450到3,550</td><td>3,000</td></tr>
+<tr><th scope="row">4極（4P）</th><td>1,800</td><td>1,700到1,770</td><td>1,500</td></tr>
+<tr><th scope="row">6極（6P）</th><td>1,200</td><td>1,120到1,170</td><td>1,000</td></tr>
+<tr><th scope="row">8極（8P）</th><td>900</td><td>850到880</td><td>750</td></tr>
+</tbody></table></div>
+<p>台灣的電源是60 Hz。感應馬達的實際轉速會比同步轉速低一點，精確數字以銘牌為準。</p>
+</section>
+<section id="s3">
+<h2>皮帶輪怎麼配？</h2>
+<p class="formula"><strong>風機轉速 ＝ 馬達轉速 × 馬達皮帶輪直徑 ÷ 風機皮帶輪直徑</strong></p>
+<p>例如馬達1,750 rpm，馬達輪150 mm，風機輪300 mm，風機轉速約875 rpm。</p>
+<ul>
+<li>馬達輪變大，風機變快。</li>
+<li>風機輪變大，風機變慢。</li>
+<li>直徑要用節圓直徑，不是皮帶輪的最外緣。</li>
+<li>皮帶會有少量打滑，實際轉速要用轉速計量測。</li>
+</ul>
+</section>
+<section id="s4">
+<h2>換皮帶輪之前，先算這三個數字</h2>
+<p>轉速改變後，風量、壓力和功率會一起改變：</p>
+<div class="table"><table>
+<thead><tr><th scope="col">轉速</th><th scope="col">風量</th><th scope="col">壓力</th><th scope="col">功率</th></tr></thead>
+<tbody>
+<tr><th scope="row">70%</th><td>70%</td><td>49%</td><td>34%</td></tr>
+<tr><th scope="row">80%</th><td>80%</td><td>64%</td><td>51%</td></tr>
+<tr><th scope="row">90%</th><td>90%</td><td>81%</td><td>73%</td></tr>
+<tr><th scope="row">100%</th><td>100%</td><td>100%</td><td>100%</td></tr>
+<tr><th scope="row">105%</th><td>105%</td><td>110%</td><td>116%</td></tr>
+<tr><th scope="row">110%</th><td>110%</td><td>121%</td><td>133%</td></tr>
+<tr><th scope="row">120%</th><td>120%</td><td>144%</td><td>173%</td></tr>
+</tbody></table></div>
+<p>轉速只提高10%，功率就會增加約33%。因此提高轉速前，一定要確認馬達電流、葉輪的最高轉速和皮帶能不能承受。不確定時不要自行更換。</p>
+</section>
+<section id="s5">
+<h2>皮帶長度怎麼算？</h2>
+<p class="formula"><strong>皮帶長度 ≒ 2C ＋ 1.57 ×（D ＋ d）＋（D － d）² ÷ 4C</strong></p>
+<p>C 是兩軸中心距離，D 是大輪直徑，d 是小輪直徑，單位都用 mm。</p>
+<p>最簡單的方法，是照舊皮帶上印的型號購買。例如「B-60」，英文字母是皮帶斷面，數字是以英吋表示的長度。各廠牌的長度標示方式可能不同，請用同一廠牌的對照表確認。</p>
+</section>
+<section id="s6">
+<h2>馬達電流怎麼算？</h2>
+<p class="formula"><strong>三相電流（A）＝ 輸出功率（kW）× 1,000 ÷（1.732 × 電壓 × 效率 × 功率因數）</strong></p>
+<p>下面用效率85%、功率因數0.80估算：</p>
+<div class="table"><table>
+<thead><tr><th scope="col">馬力</th><th scope="col">三相220 V</th><th scope="col">三相380 V</th><th scope="col">三相440 V</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 HP</th><td>約2.9 A</td><td>約1.7 A</td><td>約1.4 A</td></tr>
+<tr><th scope="row">2 HP</th><td>約5.8 A</td><td>約3.3 A</td><td>約2.9 A</td></tr>
+<tr><th scope="row">3 HP</th><td>約8.6 A</td><td>約5.0 A</td><td>約4.3 A</td></tr>
+<tr><th scope="row">5 HP</th><td>約14.4 A</td><td>約8.3 A</td><td>約7.2 A</td></tr>
+<tr><th scope="row">7.5 HP</th><td>約21.6 A</td><td>約12.5 A</td><td>約10.8 A</td></tr>
+<tr><th scope="row">10 HP</th><td>約28.8 A</td><td>約16.7 A</td><td>約14.4 A</td></tr>
+<tr><th scope="row">15 HP</th><td>約43.2 A</td><td>約25.0 A</td><td>約21.6 A</td></tr>
+<tr><th scope="row">20 HP</th><td>約57.6 A</td><td>約33.3 A</td><td>約28.8 A</td></tr>
+<tr><th scope="row">30 HP</th><td>約86.3 A</td><td>約50.0 A</td><td>約43.2 A</td></tr>
+</tbody></table></div>
+<p>小馬力馬達的效率和功率因數較低，實際電流會更高。選用電線、開關和過載保護時，要依馬達銘牌和電工法規，不能只用估算值。</p>
+</section>
+<section id="s7">
+<h2>量到的電流代表什麼？</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">量測結果</th><th scope="col">可能的情況</th></tr></thead>
+<tbody>
+<tr><th scope="row">三相都比銘牌高</th><td>風機過載、電壓過低、軸承卡住，或轉速被調得太快</td></tr>
+<tr><th scope="row">三相都明顯偏低</th><td>風門關閉、濾網堵塞或皮帶斷裂。離心風機風量變小時，電流通常也會下降</td></tr>
+<tr><th scope="row">三相差距很大</th><td>電源不平衡、接點不良、缺相或馬達線圈異常</td></tr>
+</tbody></table></div>
+<p>量測電流屬於帶電作業，要由合格的電氣人員進行。</p>
+</section>
+<section class="faq" id="faq">
+<h2>常見問題</h2>
+<h3>4極馬達的轉速是多少？</h3>
+<p>台灣使用60 Hz，4極馬達的同步轉速是1,800 rpm，滿載時約1,700到1,770 rpm。</p>
+<h3>想讓風機轉快一點，要換哪個皮帶輪？</h3>
+<p>可以把馬達輪換大，或把風機輪換小。但轉速提高10%，功率約增加33%，要先確認馬達不會過載，而且沒有超過葉輪的轉速上限。</p>
+<h3>5馬力三相220 V 馬達的電流大約多少？</h3>
+<p>用效率85%、功率因數0.80估算，約14.4 A。實際數值請看馬達銘牌。</p>
+<h3>50 Hz 的風機可以用在60 Hz 嗎？</h3>
+<p>轉速會提高約20%，功率約增加73%，很可能過載。使用前要先請原廠確認。</p>
+</section>
+<section class="contact">
+<h2>要調整風機轉速？</h2>
+<p>聯絡人：吳家慶（順光創新股份有限公司）<br>聯絡電話：<a href="tel:+886222696111">02-2269-6111</a><br>諮詢信箱：<a href="mailto:sales@shun-kuang.com.tw">sales@shun-kuang.com.tw</a><br><a href="inquiry.html">填寫維修與詢價需求單</a></p>
+</section>
+<section>
+<h2>相關主題</h2>
+<ul><li><a href="fan-maintenance.html">風機保養完整指南：檢查項目、週期、步驟與紀錄表</a></li><li><a href="fan-energy.html">風機節能：變頻、轉速控制、電費計算與常見浪費</a></li><li><a href="fan-replacement.html">風機更換與訂做：什麼時候該換、要量哪些尺寸、施工流程</a></li><li><a href="fan-troubleshooting.html">風機故障排除：異音、震動、風量變小、跳電與不轉</a></li></ul>
+</section>
+
+<footer>最後更新：2026年12月25日</footer>
+</main>
+</body>
+</html>
