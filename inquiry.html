@@ -74,7 +74,7 @@
      "name": "按下按鈕沒有反應怎麼辦？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "你的裝置可能沒有設定信箱軟體。請按「複製內容」，再貼到信箱寄到 sales@shun-kuang.com.tw，或直接打 02-2269-6111。"
+      "text": "你的裝置可能沒有設定信箱軟體。請按「複製內容」，再貼到 LINE（@161rlpvc）或信箱傳給我們，也可以直接打 02-2269-6111。"
      }
     },
     {
@@ -140,7 +140,7 @@
     msg.textContent="已開啟信箱軟體，請附上照片後寄出。沒有反應時，請按「複製內容」。";
   });
   document.getElementById("cp").addEventListener("click",function(){
-    var t=text(),ok=function(){msg.textContent="已複製，可以貼到信箱或通訊軟體。"},no=function(){msg.textContent="無法自動複製，請改用電話 02-2269-6111 聯絡。"};
+    var t=text(),ok=function(){msg.textContent="已複製，可以貼到 LINE（@161rlpvc）或信箱。"},no=function(){msg.textContent="無法自動複製，請改用電話 02-2269-6111 聯絡。"};
     if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,no);else no();
   });
   document.getElementById("pr").addEventListener("click",function(){window.print()});
@@ -177,14 +177,14 @@
 <h3>填寫需求單後，資料會存在網站上嗎？</h3>
 <p>不會。按下按鈕後，會用你自己的信箱軟體開啟一封信，寄出前都可以修改。網站不會儲存你填的內容。</p>
 <h3>按下按鈕沒有反應怎麼辦？</h3>
-<p>你的裝置可能沒有設定信箱軟體。請按「複製內容」，再貼到信箱寄到 sales@shun-kuang.com.tw，或直接打 02-2269-6111。</p>
+<p>你的裝置可能沒有設定信箱軟體。請按「複製內容」，再貼到 LINE（@161rlpvc）或信箱傳給我們，也可以直接打 02-2269-6111。</p>
 <h3>不知道是什麼風機，也可以詢問嗎？</h3>
 <p>可以。拍下整台風機、銘牌和安裝位置，並說明遇到的狀況就可以了。</p>
 </section>
 <section class="contact">
 <h2>想直接說明？</h2>
 <p>全台灣都可以到場，各廠牌的風機都可以維修，也提供定期保養合約和緊急搶修。</p>
-<p>聯絡人：吳家慶（順光創新股份有限公司工程部）<br>聯絡電話：<a href="tel:+886222696111">02-2269-6111</a><br>諮詢信箱：<a href="mailto:sales@shun-kuang.com.tw">sales@shun-kuang.com.tw</a><br>營業時間：平日 8:30 到 17:30，週末和緊急搶修也可以聯絡</p>
+<p>聯絡人：吳家慶（順光創新股份有限公司工程部）<br>聯絡電話：<a href="tel:+886222696111">02-2269-6111</a><br>諮詢信箱：<a href="mailto:sales@shun-kuang.com.tw">sales@shun-kuang.com.tw</a><br>LINE：<a href="https://line.me/R/ti/p/%40161rlpvc">@161rlpvc</a><br>營業時間：平日 8:30 到 17:30，週末和緊急搶修也可以聯絡</p>
 </section>
 <section>
 <h2>相關主題</h2>
