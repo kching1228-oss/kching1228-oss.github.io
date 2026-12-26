@@ -60,6 +60,7 @@
 - [風管尺寸計算：風量對照表、風速建議、方管換算圓管](https://kching1228-oss.github.io/duct-size.html)：輸入風量和風速，計算圓形與方形風管尺寸、摩擦損失和等效直徑，附風管尺寸與風量對照表、各場所建議風速。
 - [風機轉速計算：馬達極數、皮帶輪尺寸、皮帶長度與馬達電流](https://kching1228-oss.github.io/fan-speed.html)：計算皮帶輪比、風機轉速、皮帶長度和馬達電流，附2極、4極、6極、8極馬達轉速表，以及調整轉速後的風量、壓力和功率變化。
 - [順光風機系列：離心式、箱型、軸流、噴流、屋頂式與換氣扇](https://kching1228-oss.github.io/fan-products.html)：台灣製造的順光風機系列，整理 SS、SDF、SSD、BIC、TF、BSF、BBIC、VAF、STF、SJF、BSFD、CRD、CRB、SRA 風機，以及 SK 工業壁扇和 SWF 浴廁換氣扇的特點、尺寸、風量和用途。
+- [順光風機尺寸表：BSF 箱型、SSD、VAF 軸流、CRD／CRB／SRA 屋頂式](https://kching1228-oss.github.io/fan-dimensions.html)：順光風機的安裝尺寸表，列出 BSF 箱型的進出風口和箱體、SSD 直結離心式的入風口和出風口、VAF 軸流的機筒內徑和法蘭螺孔，以及 CRD、CRB、SRA 屋頂式的底座、風量和重量，換舊風機前可以先對照。
 - [風機種類比較：離心式、軸流式、斜流式、箱型、噴流與屋頂式](https://kching1228-oss.github.io/fan-types.html)：比較離心式、軸流式、斜流式、箱型、噴流、壁式與屋頂式風機的構造、風量、靜壓、噪音和適用場所，並說明前傾、後傾、翼截式葉輪的差別。
 - [風機節能：變頻、轉速控制、電費計算與常見浪費](https://kching1228-oss.github.io/fan-energy.html)：風機省電的方法：降低轉速、變頻器、一氧化碳控制、改善風管和皮帶。附年用電量計算例子，以及使用變頻器時要注意的問題。
 - [風機名詞解釋：CMM、靜壓、喘振、動平衡等常用術語](https://kching1228-oss.github.io/fan-glossary.html)：用簡單的話解釋風機常用名詞：CMM、CMH、CFM、靜壓、全壓、性能曲線、運轉點、喘振、動平衡、直結、皮帶傳動、左旋右旋、變頻器等。
