@@ -107,7 +107,7 @@ dt { color:var(--mute); } dd { margin:0; overflow-wrap:anywhere; }
 .toc h2 { margin:0; }
 .toc summary { list-style:none; margin:0 0 8px; }
 .toc summary::-webkit-details-marker { display:none; }
-.toc + p { font-size:1.2rem; line-height:1.85; margin-top:clamp(36px,5vw,72px); }
+.wrap .toc + p { font-size:1.2rem; line-height:1.85; margin-top:clamp(36px,5vw,72px); }
 .toc ul { list-style:none; margin:0; padding:0; font-size:.98rem; line-height:1.55; }
 .toc li { margin:0; }
 .toc a { display:block; padding:6px 0; }
