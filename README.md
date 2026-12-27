@@ -22,6 +22,12 @@
 - `fan-noise.html`：風機噪音
 - `factory-ventilation.html`：工廠通風降溫
 - `smoke-exhaust-fan.html`：消防排煙風機
+- `fan-encyclopedia.html`：風機百科總目錄（可用關鍵字查）
+- `fan-history.html`：風機的歷史
+- `fan-parts.html`：風機構造圖解
+- `fan-motor.html`：風機馬達與銘牌
+- `duct-accessories.html`：風管配件
+- `fan-standards.html`：風機標準與認證
 - `inquiry.html`：維修與詢價需求單
 - `style.css`：版面樣式
 - `llms.txt`：純文字摘要

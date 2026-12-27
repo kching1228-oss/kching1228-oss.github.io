@@ -200,6 +200,26 @@
     },
     {
      "@type": "DefinedTerm",
+     "name": "系統效應",
+     "description": "彎頭或障礙物太靠近風機，讓風機達不到型錄性能的現象。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "自由風量",
+     "description": "完全沒有阻力時的最大風量，也就是靜壓0時的風量。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "聲功率",
+     "description": "風機本身發出的聲音能量，跟距離無關。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "聲壓",
+     "description": "在某個位置聽到的聲音大小，距離越遠越小。"
+    },
+    {
+     "@type": "DefinedTerm",
      "name": "葉輪",
      "description": "旋轉並推動空氣的零件，也稱為風輪或風葉。"
     },
@@ -265,6 +285,31 @@
     },
     {
      "@type": "DefinedTerm",
+     "name": "進風錐",
+     "description": "裝在離心葉輪入口的喇叭形零件，讓空氣平順進入，也叫集風器。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "主軸",
+     "description": "支撐葉輪並傳遞動力的軸。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "聯軸器",
+     "description": "把馬達軸和風機主軸連在一起的零件。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "多翼式葉輪",
+     "description": "有很多短葉片、像松鼠籠的前傾葉輪，也叫西洛哥（Sirocco）風機。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "翼截式葉輪",
+     "description": "葉片斷面像機翼的後傾葉輪，效率高，但怕粉塵磨損。"
+    },
+    {
+     "@type": "DefinedTerm",
      "name": "動平衡",
      "description": "調整葉輪重量分布，讓旋轉時不會產生過大震動。"
     },
@@ -310,6 +355,51 @@
     },
     {
      "@type": "DefinedTerm",
+     "name": "感應馬達",
+     "description": "最常見的交流馬達，構造簡單耐用，實際轉速比同步轉速低一點。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "EC 馬達",
+     "description": "內建控制電路的直流無刷馬達，省電而且容易調速。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "極數（P）",
+     "description": "馬達磁極的數量。60 Hz 時，4極馬達約每分鐘1,750轉。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "IP 防護等級",
+     "description": "防塵和防水的等級。第一碼是防塵，第二碼是防水，例如 IP55。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "絕緣等級",
+     "description": "馬達線圈能承受的溫度等級。B 是130°C，F 是155°C，H 是180°C。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "IE3",
+     "description": "馬達的能源效率等級，數字越大效率越高。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "S1",
+     "description": "馬達的使用方式代號，表示可以連續運轉。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Y-△ 啟動",
+     "description": "先用 Y 接啟動再切換成 △ 運轉，用來降低三相馬達的啟動電流。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "電容",
+     "description": "單相馬達啟動或運轉用的零件，老化後馬達會變慢或轉不動。"
+    },
+    {
+     "@type": "DefinedTerm",
      "name": "機械通風",
      "description": "用風機送風或排風，不只靠門窗自然流動。"
     },
@@ -325,12 +415,12 @@
     },
     {
      "@type": "DefinedTerm",
-     "name": "防火風門",
+     "name": "防火閘門（防火風門）",
      "description": "火災時關閉風管，防止火勢和濃煙蔓延的裝置。"
     },
     {
      "@type": "DefinedTerm",
-     "name": "止回風門",
+     "name": "逆止風門（止回風門）",
      "description": "只讓空氣往一個方向流動，避免倒灌。"
     },
     {
@@ -342,6 +432,56 @@
      "@type": "DefinedTerm",
      "name": "防煙區劃",
      "description": "用防煙壁把空間分區，限制濃煙擴散。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "防煙閘門",
+     "description": "由偵煙器或消防系統控制，關閉後阻擋煙經過風管的裝置。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "調節風門",
+     "description": "裝在風管裡、用來調整風量的葉片。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "消音箱",
+     "description": "裝在風管上、吸收氣流和風機聲音的箱體。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "導風片",
+     "description": "裝在彎頭裡的弧形鐵片，讓空氣順著轉彎。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "清掃孔",
+     "description": "風管上可以打開的檢查和清潔口。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "CNS",
+     "description": "中華民國國家標準。送風機是 CNS 7778，檢驗法是 CNS 7779。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AMCA",
+     "description": "國際性的風機協會，制定風機的測試方法，也辦理產品認證。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "ISO 5801",
+     "description": "用標準風道測試風機性能的國際標準。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "FEI",
+     "description": "風機能效指標，在相同風量和壓力下和參考風機比較，數字大於1表示比較省電。"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "G6.3",
+     "description": "轉動零件的平衡品質等級，數字越小要求越嚴格。"
     }
    ]
   }
@@ -351,18 +491,18 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=62d0cd56">
+<link rel="stylesheet" href="style.css?v=cd1a8920">
 <script>document.documentElement.className="js"</script>
 </head>
 <body>
-<div class="nav"><div class="w"><a class="brand" href="./"><img src="img/sk-logo.svg" alt="順光 SK 商標" width="59" height="28">順光創新</a><nav id="menu" aria-label="主選單"><a href="fan-repair.html">風機維修</a><a href="maintenance-contract.html">保養合約</a><a href="custom-fan.html">設備製造</a><a href="fan-selection.html">風機怎麼選</a><a href="unit-converter.html">單位換算</a><a href="fan-products.html">順光風機</a><a href="./#knowledge">全部主題</a></nav><a class="tel" href="tel:+886222696111">02-2269-6111</a><button type="button" aria-expanded="false" aria-controls="menu" onclick="this.setAttribute('aria-expanded',this.closest('.nav').classList.toggle('open'))">選單</button></div></div>
+<div class="nav"><div class="w"><a class="brand" href="./"><img src="img/sk-logo.svg" alt="順光 SK 商標" width="59" height="28">順光創新</a><nav id="menu" aria-label="主選單"><a href="fan-repair.html">風機維修</a><a href="maintenance-contract.html">保養合約</a><a href="custom-fan.html">設備製造</a><a href="fan-selection.html">風機怎麼選</a><a href="unit-converter.html">單位換算</a><a href="fan-products.html">順光風機</a><a href="fan-encyclopedia.html">風機百科</a></nav><a class="tel" href="tel:+886222696111">02-2269-6111</a><button type="button" aria-expanded="false" aria-controls="menu" onclick="this.setAttribute('aria-expanded',this.closest('.nav').classList.toggle('open'))">選單</button></div></div>
 <header class="top"><div class="w"><div>
 <h1>風機名詞解釋</h1>
 <p class="lead">看型錄、報價單或保養報告時，可以查這一頁。</p>
 <p class="who">順光創新股份有限公司　工程部　吳家慶</p>
 </div></div></header>
 <main class="wrap">
-<nav class="toc" aria-label="本頁目錄"><details open><summary><h2>本頁內容</h2></summary><ul><li><a href="#s1">風量和壓力</a></li><li><a href="#s2">性能和運轉</a></li><li><a href="#s3">構造和零件</a></li><li><a href="#s4">保養和電氣</a></li><li><a href="#s5">建築和消防</a></li><li><a href="#faq">常見問題</a></li></ul></details><script>if(innerWidth<1080)document.querySelector(".toc details").open=false</script></nav>
+<nav class="toc" aria-label="本頁目錄"><details open><summary><h2>本頁內容</h2></summary><ul><li><a href="#s1">風量和壓力</a></li><li><a href="#s2">性能和運轉</a></li><li><a href="#s3">構造和零件</a></li><li><a href="#s4">保養和電氣</a></li><li><a href="#s5">建築和消防</a></li><li><a href="#s6">標準和認證</a></li><li><a href="#faq">常見問題</a></li></ul></details><script>if(innerWidth<1080)document.querySelector(".toc details").open=false</script></nav>
 <section id="s1">
 <h2>風量和壓力</h2>
 <dl class="terms">
@@ -393,6 +533,10 @@
 <dt>過載</dt><dd>馬達負擔超過額定值，會發熱並造成跳電。</dd>
 <dt>風機定律</dt><dd>說明轉速改變時，風量、壓力和功率如何變化的關係。</dd>
 <dt>短路</dt><dd>剛送進來的新鮮空氣直接被排風口抽走，沒有流過整個空間。</dd>
+<dt>系統效應</dt><dd>彎頭或障礙物太靠近風機，讓風機達不到型錄性能的現象。</dd>
+<dt>自由風量</dt><dd>完全沒有阻力時的最大風量，也就是靜壓0時的風量。</dd>
+<dt>聲功率</dt><dd>風機本身發出的聲音能量，跟距離無關。</dd>
+<dt>聲壓</dt><dd>在某個位置聽到的聲音大小，距離越遠越小。</dd>
 </dl>
 </section>
 <section id="s3">
@@ -411,6 +555,11 @@
 <dt>避震器</dt><dd>裝在風機底部或吊架上的彈簧或橡膠，用來減少震動。</dd>
 <dt>號數（#）</dt><dd>離心式和箱型風機的尺寸代號，數字越大尺寸越大。</dd>
 <dt>左旋、右旋</dt><dd>葉輪的旋轉方向，要說明從哪一側看。順光型錄是面對皮帶輪或馬達判斷。</dd>
+<dt>進風錐</dt><dd>裝在離心葉輪入口的喇叭形零件，讓空氣平順進入，也叫集風器。</dd>
+<dt>主軸</dt><dd>支撐葉輪並傳遞動力的軸。</dd>
+<dt>聯軸器</dt><dd>把馬達軸和風機主軸連在一起的零件。</dd>
+<dt>多翼式葉輪</dt><dd>有很多短葉片、像松鼠籠的前傾葉輪，也叫西洛哥（Sirocco）風機。</dd>
+<dt>翼截式葉輪</dt><dd>葉片斷面像機翼的後傾葉輪，效率高，但怕粉塵磨損。</dd>
 </dl>
 </section>
 <section id="s4">
@@ -425,6 +574,15 @@
 <dt>變頻器</dt><dd>改變電源頻率來調整馬達轉速，也寫成 VFD 或 INV。</dd>
 <dt>絕緣電阻</dt><dd>馬達線圈和外殼之間的絕緣程度，太低代表可能受潮或老化。</dd>
 <dt>上鎖掛牌</dt><dd>維修前切斷電源、鎖住開關並掛警示牌，避免別人誤送電。</dd>
+<dt>感應馬達</dt><dd>最常見的交流馬達，構造簡單耐用，實際轉速比同步轉速低一點。</dd>
+<dt>EC 馬達</dt><dd>內建控制電路的直流無刷馬達，省電而且容易調速。</dd>
+<dt>極數（P）</dt><dd>馬達磁極的數量。60 Hz 時，4極馬達約每分鐘1,750轉。</dd>
+<dt>IP 防護等級</dt><dd>防塵和防水的等級。第一碼是防塵，第二碼是防水，例如 IP55。</dd>
+<dt>絕緣等級</dt><dd>馬達線圈能承受的溫度等級。B 是130°C，F 是155°C，H 是180°C。</dd>
+<dt>IE3</dt><dd>馬達的能源效率等級，數字越大效率越高。</dd>
+<dt>S1</dt><dd>馬達的使用方式代號，表示可以連續運轉。</dd>
+<dt>Y-△ 啟動</dt><dd>先用 Y 接啟動再切換成 △ 運轉，用來降低三相馬達的啟動電流。</dd>
+<dt>電容</dt><dd>單相馬達啟動或運轉用的零件，老化後馬達會變慢或轉不動。</dd>
 </dl>
 </section>
 <section id="s5">
@@ -433,10 +591,25 @@
 <dt>機械通風</dt><dd>用風機送風或排風，不只靠門窗自然流動。</dd>
 <dt>誘導式通風</dt><dd>用噴流風機帶動周圍空氣，也稱為噴流通風。</dd>
 <dt>豎井</dt><dd>貫穿多個樓層、讓空氣或管線通過的垂直空間。</dd>
-<dt>防火風門</dt><dd>火災時關閉風管，防止火勢和濃煙蔓延的裝置。</dd>
-<dt>止回風門</dt><dd>只讓空氣往一個方向流動，避免倒灌。</dd>
+<dt>防火閘門（防火風門）</dt><dd>火災時關閉風管，防止火勢和濃煙蔓延的裝置。</dd>
+<dt>逆止風門（止回風門）</dt><dd>只讓空氣往一個方向流動，避免倒灌。</dd>
 <dt>排煙設備</dt><dd>火災時排除濃煙的消防設備，和一般通風設備的要求不同。</dd>
 <dt>防煙區劃</dt><dd>用防煙壁把空間分區，限制濃煙擴散。</dd>
+<dt>防煙閘門</dt><dd>由偵煙器或消防系統控制，關閉後阻擋煙經過風管的裝置。</dd>
+<dt>調節風門</dt><dd>裝在風管裡、用來調整風量的葉片。</dd>
+<dt>消音箱</dt><dd>裝在風管上、吸收氣流和風機聲音的箱體。</dd>
+<dt>導風片</dt><dd>裝在彎頭裡的弧形鐵片，讓空氣順著轉彎。</dd>
+<dt>清掃孔</dt><dd>風管上可以打開的檢查和清潔口。</dd>
+</dl>
+</section>
+<section id="s6">
+<h2>標準和認證</h2>
+<dl class="terms">
+<dt>CNS</dt><dd>中華民國國家標準。送風機是 CNS 7778，檢驗法是 CNS 7779。</dd>
+<dt>AMCA</dt><dd>國際性的風機協會，制定風機的測試方法，也辦理產品認證。</dd>
+<dt>ISO 5801</dt><dd>用標準風道測試風機性能的國際標準。</dd>
+<dt>FEI</dt><dd>風機能效指標，在相同風量和壓力下和參考風機比較，數字大於1表示比較省電。</dd>
+<dt>G6.3</dt><dd>轉動零件的平衡品質等級，數字越小要求越嚴格。</dd>
 </dl>
 </section>
 <section class="faq" id="faq">
@@ -453,7 +626,7 @@
 </section>
 <section>
 <h2>相關主題</h2>
-<ul><li><a href="unit-converter.html">風機單位換算：風量 CMM、CMH、CFM，靜壓 mmAq、Pa、inAq</a></li><li><a href="fan-airflow-pressure.html">風量與靜壓計算：公式、風管阻力、馬達功率與線上試算</a></li><li><a href="fan-types.html">風機種類比較：離心式、軸流式、斜流式、箱型、噴流與屋頂式</a></li><li><a href="fan-selection.html">風機怎麼選？7個步驟看懂種類、風量、靜壓和馬達</a></li></ul>
+<ul><li><a href="fan-encyclopedia.html">風機百科：種類、構造、選機、計算、保養與維修總目錄</a></li><li><a href="unit-converter.html">風機單位換算：風量 CMM、CMH、CFM，靜壓 mmAq、Pa、inAq</a></li><li><a href="fan-airflow-pressure.html">風量與靜壓計算：公式、風管阻力、馬達功率與線上試算</a></li><li><a href="fan-types.html">風機種類比較：離心式、軸流式、斜流式、箱型、噴流與屋頂式</a></li><li><a href="fan-selection.html">風機怎麼選？7個步驟看懂種類、風量、靜壓和馬達</a></li></ul>
 </section>
 
 </main>

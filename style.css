@@ -72,7 +72,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .asks li { break-inside:avoid; margin:0; padding:0 0 32px; }
 .asks h3 { font-size:1.3rem; line-height:1.45; margin:0 0 6px; }
 .asks p { margin:0; color:var(--mute); }
-.dir { display:grid; grid-template-columns:repeat(5,1fr); gap:36px 28px; margin-top:clamp(32px,5vw,56px); padding-top:clamp(40px,5vw,56px); border-top:1px solid #c9d5da; }
+.dir { display:grid; grid-template-columns:repeat(3,1fr); gap:36px 28px; margin-top:clamp(32px,5vw,56px); padding-top:clamp(40px,5vw,56px); border-top:1px solid #c9d5da; }
 .dir h3 { font-size:1rem; margin:0 0 10px; }
 .dir ul { list-style:none; margin:0; padding:0; font-size:.98rem; }
 .dir li { margin:0; line-height:1.55; }
@@ -277,3 +277,11 @@ footer p { margin:0 0 4px; }
   .slip .fx { display:block; font-size:12.5pt; font-weight:700; margin:12pt 0; }
   .slip .of { display:table; min-width:0; margin-top:16pt; font-size:11pt; } .of th, .of td { border:1px solid var(--ink); padding:13pt 8pt; } .of th { width:7em; background:#e4e9eb; } .of td { width:30%; }
 }
+/* 風機百科 */
+.wiki label { flex:1 1 100%; } .wrap .wiki input { width:100%; max-width:26em; }
+.wiki output:empty { display:none; }
+.ent { list-style:none; padding:0 !important; margin:0; }
+.ent li { margin:0; padding:16px 0; border-top:1px solid var(--line); }
+.ent a { font-weight:600; font-size:1.08rem; } .ent p { margin:4px 0 0; color:var(--mute); font-size:1rem; line-height:1.7; }
+[hidden] { display:none !important; }
+.all { margin:32px 0 0; font-size:1.15rem; font-weight:600; }
