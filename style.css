@@ -173,7 +173,7 @@ figcaption { color:var(--mute); font-size:.95rem; margin-top:8px; }
 .paper .top { background:none; }
 .paper .top .w { max-width:948px; padding-top:clamp(32px,4vw,52px); padding-bottom:0; }
 .paper .top h1 { font-size:clamp(1.65rem,3.4vw,2.2rem); }
-.paper .top .lead { font-size:1.05rem; margin-top:8px; color:var(--mute); }
+.paper .top .lead { max-width:none; font-size:1.05rem; margin-top:8px; color:var(--mute); }
 .paper main.wrap { display:block; max-width:948px; }
 .paper .wrap section { padding-top:48px; } .paper .wrap h2 { font-size:1.35rem; margin-bottom:12px; } .paper .wrap .slip + script + section { padding-top:52px; }
 .paper .wrap .contact { background:none; border-top:3px solid var(--ink); border-radius:0; padding:18px 0 0; margin-top:56px; }
@@ -184,18 +184,16 @@ figcaption { color:var(--mute); font-size:.95rem; margin-top:8px; }
 .ln { display:flex; justify-content:space-between; font-size:.92rem; margin:14px 0 6px; }
 .slip .g { display:grid; grid-template-columns:7em 1fr 7em 1fr; border:1px solid var(--ink); }
 .slip .g > * { border-bottom:1px solid var(--rule); } .slip .g > :nth-last-child(-n+2) { border-bottom:0; } .slip .k, .slip .v:not(.wide, .r) { border-right:1px solid var(--rule); }
-.slip .t { grid-column:1/-1; background:#e4e9eb; font-size:1rem; margin:0; padding:7px 12px; }
 .slip .k { background:#f6f8f8; padding:11px 12px; font-size:.97rem; } .slip .k b { color:#b3202a; font-weight:700; margin-left:2px; }
 .slip .v { background:#fff; min-width:0; } .slip .wide { grid-column:2/-1; }
-.slip .v > input, .slip select, .slip textarea { display:block; width:100%; min-height:46px; font:inherit; font-size:1rem; color:var(--ink); background:none; border:0; border-radius:0; padding:10px 12px; margin:0; }
+.slip .v > input, .slip textarea { display:block; width:100%; min-height:46px; font:inherit; font-size:1rem; color:var(--ink); background:none; border:0; border-radius:0; padding:10px 12px; margin:0; }
 .slip textarea { resize:vertical; }
-.slip .v > input:focus-visible, .slip select:focus-visible, .slip textarea:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+.slip .v > input:focus-visible, .slip textarea:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
 .slip ::placeholder { color:#6d7b83; opacity:1; }
-.slip .c { display:grid; grid-template-columns:repeat(4,1fr); gap:0 12px; padding:3px 12px; font-size:1rem; } .slip .few { display:flex; flex-wrap:wrap; gap:0 24px; }
+.slip .c { display:flex; flex-wrap:wrap; gap:0 26px; padding:3px 12px; font-size:1rem; } .slip .n { padding:11px 12px; }
 .slip .c label { display:flex; align-items:center; gap:6px; min-height:40px; cursor:pointer; }
-.slip select { width:calc(100% - 8px); padding-left:8px; }
 .slip .c input { width:16px; height:16px; margin:0; flex:none; accent-color:var(--accent); }
-.of { display:none; }
+.of, .fx, .slip:not(.phone) .mb, .phone .pc { display:none; } .slip.phone .mb + button { background:#fff; color:var(--accent); }
 .slip .acts { margin-top:18px; } .slip .acts button { border-radius:4px; }
 #msg:not(:empty) { margin-top:4px; font-weight:600; }
 .acts button { font:inherit; font-weight:600; padding:11px 24px; margin:0 8px 10px 0; border-radius:99px; border:1px solid var(--accent); background:#fff; color:var(--accent); cursor:pointer; }
@@ -253,10 +251,10 @@ footer p { margin:0 0 4px; }
   .terms dd { margin-bottom:14px; }
   .calc fieldset { padding:20px 18px 22px; }
   .hd img { display:none; }
-  .slip .g { grid-template-columns:5em 1fr; } .slip .v:not(.wide) { border-right:0; }
-  .slip .c { grid-template-columns:repeat(auto-fill,minmax(6.3em,1fr)); gap:0 4px; padding:3px 8px; } .slip .few { gap:0 18px; }
+  .slip .g { grid-template-columns:5.9em 1fr; } .slip .v:not(.wide) { border-right:0; }
+  .slip .c { display:grid; grid-template-columns:1fr 1fr; gap:0 4px; padding:3px 10px; } .slip .n { padding:11px 10px; }
   .slip .k { padding:12px 2px 11px 8px; font-size:.93rem; }
-  .slip .acts button { padding:11px 18px; }
+  .slip .acts button { padding:11px 14px; }
 }
 @media print {
   .nav, .toc, .acts, .cta, .bar, .top.pic figure { display:none !important; }
@@ -268,14 +266,14 @@ footer p { margin:0 0 4px; }
   .paper main > :not(.slip), .paper footer, .paper .lead, #msg { display:none !important; }
   .paper .w, .paper main.wrap { max-width:none; padding:0 !important; }
   .paper .top h1 { font-size:17pt; text-align:center; }
-  .slip { font-size:10pt; line-height:1.4; margin-top:8pt; }
+  .slip { font-size:11.5pt; line-height:1.5; margin-top:8pt; }
   .slip * { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
   .slip .g { grid-template-columns:6.6em 1fr 6.6em 1fr; } .hd img { display:block; } .slip .v:not(.wide, .r) { border-right:1px solid var(--rule); }
-  .slip .hd, .slip .ln, .slip .k, .slip .v > input, .slip select, .slip textarea { font-size:10pt; }
-  .slip .hd strong { font-size:12pt; }
-  .slip .t { font-size:10.5pt; padding:4pt 8pt; } .slip .k { padding:5pt 8pt; }
-  .slip .v > input, .slip select { min-height:0; height:24pt; padding:0 8pt; appearance:none; }
-  .slip textarea { min-height:0; padding:5pt 8pt; resize:none; } .slip ::placeholder, .slip select:has(option[value=""]:checked) { color:transparent; }
-  .slip .c { grid-template-columns:repeat(4,1fr); padding:2pt 8pt; gap:0 8pt; font-size:10pt; } .slip .few { gap:0 16pt; } .slip .c label { min-height:18pt; gap:4pt; } .slip .c input { width:10pt; height:10pt; }
-  .slip .of { display:table; min-width:0; margin-top:10pt; font-size:10pt; } .of th, .of td { border:1px solid var(--ink); padding:7pt 8pt; } .of th { width:7em; background:#e4e9eb; } .of td { width:30%; }
+  .slip .hd, .slip .ln { font-size:10.5pt; } .slip .hd strong { font-size:13pt; }
+  .slip .k, .slip .v > input, .slip textarea, .slip .c, .slip .n { font-size:11.5pt; } .slip .k { padding:11pt 8pt; }
+  .slip .v > input { min-height:0; height:40pt; padding:0 8pt; }
+  .slip textarea { min-height:0; height:200pt; padding:10pt 8pt; resize:none; } .slip ::placeholder { color:transparent; }
+  .slip .c { display:flex; padding:6pt 8pt; gap:0 20pt; } .slip .c label { min-height:28pt; gap:5pt; } .slip .c input { width:12pt; height:12pt; } .slip .n { padding:11pt 8pt; }
+  .slip .fx { display:block; font-size:12.5pt; font-weight:700; margin:12pt 0; }
+  .slip .of { display:table; min-width:0; margin-top:16pt; font-size:11pt; } .of th, .of td { border:1px solid var(--ink); padding:13pt 8pt; } .of th { width:7em; background:#e4e9eb; } .of td { width:30%; }
 }
