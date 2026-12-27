@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kching1228-oss.github.io/sitemap.xml
+Sitemap: https://kching1228-oss.github.io/sitemap.txt
