@@ -3,6 +3,11 @@
 網站：https://kching1228-oss.github.io/
 
 - `index.html`：服務頁
+- `fan-repair.html`：風機維修與搶修
+- `parking-fan-repair.html`：停車場風機維修
+- `maintenance-contract.html`：社區風機保養合約
+- `custom-fan.html`：風機訂做
+- `parking-garage-smell.html`：停車場有廢氣味
 - `fan-maintenance.html`：風機保養
 - `fan-troubleshooting.html`：故障排除
 - `parking-ventilation.html`：地下停車場通風
