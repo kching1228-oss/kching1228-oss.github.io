@@ -19,7 +19,6 @@
 - `fan-replacement.html`：更換與訂做
 - `fan-energy.html`：風機節能
 - `fan-glossary.html`：名詞解釋
-- `fan-selector.html`：風機選型工具（輸入風量和靜壓，查機型和馬力）
 - `unit-converter.html`：單位換算
 - `duct-size.html`：風管尺寸計算
 - `fan-speed.html`：轉速、皮帶輪與馬達電流
