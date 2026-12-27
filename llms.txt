@@ -59,6 +59,7 @@
 - [換氣量怎麼算？輸入坪數，查各場所需要多少風量](https://kching1228-oss.github.io/room-ventilation.html)：輸入坪數、高度和場所，計算需要的換氣風量。附辦公室、餐廳、廚房、廁所、健身房和停車場的法規通風量與換氣次數表。
 - [浴室抽風機怎麼挑？坪數、開孔和風管，幾分鐘看懂](https://kching1228-oss.github.io/bathroom-fan.html)：浴室抽風機先看坪數選風量，再量天花板開孔、風管口徑和電壓。附順光 SWF 浴室抽風機和 SK-150W 暖風乾燥機的規格、尺寸和噪音，全部台灣製造。
 - [消防排煙風機維修與更換：故障檢查、測試和法規排煙量](https://kching1228-oss.github.io/smoke-exhaust-fan.html)：消防排煙風機不能啟動、有異音或要更換？說明常見故障、維修後的測試項目、每分鐘120立方公尺的法規最低排煙量，以及為什麼要先查消防圖說。全台灣到場。
+- [風機選型工具：輸入風量和靜壓，查適合機型和馬力](https://kching1228-oss.github.io/fan-selector.html)：輸入風量（CMM、CMH、CFM）和靜壓（mmAq、Pa），查順光 BSF、SDF、BBIC、BIC 風機適合的尺寸和馬達馬力。附200 CMM 要幾馬力的對照表、42個尺寸的風量靜壓範圍，以及只有圖說時要看哪幾欄。
 - [風機單位換算：CMM、CMH、CFM 和 mmAq、Pa 線上換算](https://kching1228-oss.github.io/unit-converter.html)：線上換算風量 CMM、CMH、CFM、L/s，靜壓 mmAq、Pa、inAq，以及風速、馬力、冷凍噸、坪數和吋數，附常用對照表。
 - [風機風量、靜壓怎麼算？公式、實例和線上試算](https://kching1228-oss.github.io/fan-airflow-pressure.html)：風機風量、風速、風管壓力損失、全壓、靜壓和軸功率的計算公式，附一個從頭算到尾的例子，以及可以直接輸入數字的試算工具。
 - [風管尺寸怎麼算？風量對照表、建議風速和線上試算](https://kching1228-oss.github.io/duct-size.html)：輸入風量和風速，計算圓形與方形風管尺寸、摩擦損失和等效直徑，附風管尺寸與風量對照表、各場所建議風速。
