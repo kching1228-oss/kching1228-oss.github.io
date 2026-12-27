@@ -5,6 +5,7 @@
 - `index.html`：服務頁
 - `fan-repair.html`：風機維修與搶修
 - `parking-fan-repair.html`：停車場風機維修
+- `fan-belt.html`：排風機皮帶斷裂與更換
 - `maintenance-contract.html`：社區風機保養合約
 - `custom-fan.html`：風機訂做
 - `parking-garage-smell.html`：停車場有廢氣味
