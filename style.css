@@ -15,7 +15,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .w { max-width:calc(var(--page) + 48px); margin:0 auto; padding:0 24px; }
 
 /* 頂部導覽 */
-.nav { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.94); border-bottom:1px solid var(--line); }
+.nav { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--line); }
 .nav .w { display:flex; align-items:center; gap:28px; min-height:58px; }
 .nav a { color:var(--ink); text-decoration:none; }
 .nav .brand { display:flex; align-items:center; gap:10px; font-size:1.15rem; font-weight:700; white-space:nowrap; }
@@ -203,6 +203,13 @@ figcaption { color:var(--mute); font-size:.95rem; margin-top:8px; }
 /* 頁尾與手機底部按鈕 */
 footer { background:var(--mist); border-top:1px solid var(--line); color:var(--mute); font-size:.95rem; padding:36px 0 44px; }
 footer p { margin:0 0 4px; }
+.fi { display:flex; flex-wrap:wrap; gap:4px 1.5em; } .fi span, a[href^="mailto:"], a[href^="tel:"] { white-space:nowrap; }
+/* 標題和連結只在標點換行，不拆開詞，也不剩一個字 */
+.ka { word-break:keep-all; overflow-wrap:anywhere; } .toc .ka, .dir .ka { word-break:normal; }
+@media (max-width:350px) { .ka { word-break:normal; } }
+h3, .rel a, .ent a, .toc a, .dir a, .top .lead, figcaption, th { text-wrap:balance; }
+.rel a, .ent a { display:block; }
+p, li, dd, td { text-wrap:pretty; }
 .bar { display:none; }
 
 @media (max-width:1079px) {
