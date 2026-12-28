@@ -1,27 +1,20 @@
 /* 順光的歷史與實績（shun-kuang.html）專用：噴流風機把年份一路吹出來（左邊大口進風、右邊小口出風） */
-@font-face { font-family:"Barlow Digits"; src:url("img/barlow-digits.woff2") format("woff2"); font-weight:600; font-display:swap; unicode-range:U+30-39,U+2C,U+2E; }
-:root { --night:#06222e; --night2:#0b3444; --ice:#b9d0d9; --dim:#8fb0bd; --warm:#ffb36b; }
-.tech .nav { background:var(--night); border-color:#1d4656; }
-.tech .nav .w { max-width:none; padding-left:max(24px,calc((100vw - 1320px)/2)); padding-right:max(24px,calc((100vw - 1320px)/2)); }
-.tech .nav a { color:#e8f1f4; }
-.tech .nav nav a:hover, .tech .nav nav a[aria-current] { color:#fff; box-shadow:inset 0 -2px var(--warm); }
-.tech .nav .tel { background:#fff; color:var(--night); }
-.tech .nav button { color:#fff; border-color:var(--dim); }
-.wind { background:var(--night); color:#fff; overflow:hidden; --pad:max(24px,calc((100vw - 1320px)/2)); }
+.tech .nav .w { max-width:none; padding-left:max(24px,calc((100vw - 1120px)/2)); padding-right:max(24px,calc((100vw - 1120px)/2)); }
+.wind { background:var(--night); color:#fff; overflow:hidden; --pad:max(24px,calc((100vw - 1120px)/2)); }
 .wind .head { max-width:none; padding:clamp(40px,5vw,72px) var(--pad) clamp(28px,3.4vw,48px); display:grid; grid-template-columns:auto minmax(0,27em); justify-content:space-between; align-items:end; gap:20px 48px; }
 .wind h1 { font-size:clamp(2.35rem,6vw,5.2rem); font-weight:700; line-height:1.16; margin:0; }
 .wind h1 span { display:block; }
 .wind .lead { font-size:clamp(1.1rem,1.5vw,1.3rem); line-height:1.8; margin:0; }
 .wind .who { color:var(--ice); margin:8px 0 0; }
 
-.stage { --s:min(40vw,540px); position:relative; border-top:1px solid #2b5a6b; padding:0 var(--pad) 0 calc(var(--pad) + var(--s)*.99); min-height:calc(var(--s)*.94); display:flex; flex-direction:column; justify-content:flex-end; }
+.stage { --s:min(38vw,540px); position:relative; border-top:1px solid #2b5a6b; padding:0 var(--pad) 0 calc(var(--pad) + var(--s)*.83); min-height:calc(var(--s)*.94); display:flex; flex-direction:column; justify-content:flex-end; }
 .stage > canvas { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
-.rig { position:absolute; left:calc(var(--pad) + var(--s)*.1); top:calc(var(--s)*-.158); width:var(--s); height:var(--s); margin:0; }
+.rig { position:absolute; left:calc(var(--pad) - var(--s)*.08); top:calc(var(--s)*-.158); width:var(--s); height:var(--s); margin:0; }
 .rig img { display:block; width:100%; height:100%; }
 .rig canvas { position:absolute; }
 .stage h2 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); margin:0; font-size:1.05rem; font-weight:600; color:var(--ice); }
 /* 吹送距離：像工程圖的尺寸線，從出風口量到右邊 */
-.throw { position:absolute; left:calc(var(--pad) + var(--s)*.91); right:var(--pad); top:calc(var(--s)*.1); margin:0; display:flex; align-items:center; gap:16px; color:#fff; font-size:1.05rem; font-weight:600; line-height:1; white-space:nowrap; }
+.throw { position:absolute; left:calc(var(--pad) + var(--s)*.74); right:var(--pad); top:calc(var(--s)*.1); margin:0; display:flex; align-items:center; gap:16px; color:#fff; font-size:1.05rem; font-weight:600; line-height:1; white-space:nowrap; }
 .throw::before, .throw::after { content:""; flex:1; height:13px; background:linear-gradient(var(--dim),var(--dim)) center/100% 1px no-repeat; }
 .throw::before { border-left:1px solid var(--dim); } .throw::after { border-right:1px solid var(--dim); }
 .throw b { font:600 1.9rem/1 "Barlow Digits",system-ui,sans-serif; margin:0 4px; vertical-align:-.12em; }
@@ -45,7 +38,7 @@ html:not(.js) .yrs { display:block; } html:not(.js) .yrs p { visibility:visible;
 .wind .facts { margin:0; padding:clamp(36px,4vw,56px) var(--pad) 0; }
 .wind .facts div { border-top:1px solid #4d7888; }
 .wind .facts dt { color:var(--ice); }
-.wind .facts dd { font-size:clamp(2.7rem,5.4vw,4.6rem); font-family:"Barlow Digits",system-ui,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif; font-weight:600; line-height:1.1; }
+.wind .facts dd { font-size:clamp(2.7rem,5.4vw,4.6rem); font-weight:600; line-height:1.1; }
 .wind .facts small { font-size:1.1rem; }
 .src { margin:0; padding:26px var(--pad) clamp(32px,4vw,48px); color:var(--dim); font-size:.92rem; line-height:1.7; }
 
