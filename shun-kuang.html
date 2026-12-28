@@ -128,7 +128,7 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css?v=c0004ac8">
-<link rel="stylesheet" href="wind.css?v=1d311c9b">
+<link rel="stylesheet" href="wind.css?v=f7d91123">
 <script>document.documentElement.className="js"</script>
 </head>
 <body class="tech">
@@ -174,7 +174,7 @@
   var stage = document.querySelector(".stage"), air = document.getElementById("air"), rig = stage.querySelector(".rig"), spin = document.getElementById("spin"), body = rig.querySelector("img"),
       halt = document.getElementById("halt"), items = [].slice.call(stage.querySelectorAll(".yrs li")), c = air.getContext("2d"), sc = spin.getContext("2d");
   var calm = matchMedia("(prefers-reduced-motion:reduce)").matches, W, H, lines = [], base = document.createElement("canvas"), front = document.createElement("canvas"), dpr, x0;
-  var fan, reach = 0, goal = 0, sel = items.length - 1, intro = !calm, omega = 0, ang = 0, run = !calm, seen = false, last = 0, raf = 0;
+  var fan, reach = 0, goal = 0, sel = items.length - 1, intro = !calm, step = 0, stay = 0, omega = 0, ang = 0, run = !calm, seen = false, last = 0, raf = 0;
   function rnd(i) { var s = Math.sin(i * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s); }
   function proj(x, y, z) { var w = M[8] * x + M[9] * y + M[10] * z + M[11]; return [(M[0] * x + M[1] * y + M[2] * z + M[3]) / w, (M[4] * x + M[5] * y + M[6] * z + M[7]) / w]; }
   // 顏色代表風速：出風口最快（橙），越遠越慢（藍），像流場分析圖
@@ -209,6 +209,7 @@
     var r = items[i].firstElementChild.getBoundingClientRect(); return r.left + r.width / 2 - stage.getBoundingClientRect().left;
   }
   function mark(i) { items.forEach(function (li, j) { li.className = j === i ? "on past" : j < i ? "past" : ""; j === i ? li.firstElementChild.setAttribute("aria-current", "true") : li.firstElementChild.removeAttribute("aria-current"); }); }
+  function pause(i) { return 1.3 + .05 * items[i].lastElementChild.textContent.length; }  // 秒
   function pick(i) { intro = false; sel = i; goal = at(i); mark(i); if (!run || calm) { reach = goal; draw(0); } }
   function flow(ctx, out, dt) {
     var pile = []; for (var b = 0; b < B; b++) pile.push([]);
@@ -241,11 +242,12 @@
     if (sheet.width && dt >= 0) { var fw = sheet.width / N, i = Math.floor(ang) % N; if (spin.width !== fw) { spin.width = fw; spin.height = sheet.height; } sc.clearRect(0, 0, fw, sheet.height); sc.drawImage(sheet, i * fw, 0, fw, sheet.height, 0, 0, fw, sheet.height); }
   }
   function tick(t) {
-    raf = 0; var dt = Math.min(.05, (t - last) / 1000 || 0); last = t;
+    raf = 0; var dt = Math.max(0, Math.min(.05, (t - last) / 1000 || 0));  // 剛捲回畫面時 last 可能比 t 晚，不能變成負的
+    last = t;
     omega += (1 - omega) * Math.min(1, dt * 1.6); ang += dt * omega * 88;
-    if (intro) {  // 進場：氣流一路吹過每個年份
-      reach = Math.max(reach, x0) + dt * omega * (W - x0) / 2.6; var n = 0; items.forEach(function (_, i) { if (at(i) - (i === items.length - 1 ? 200 : 0) <= reach) n = i; }); mark(n);
-      if (reach >= goal) { intro = false; mark(sel); }
+    if (intro) {  // 進場：一年一年往前吹，每一年停到看得完說明才換下一年（字越多停越久）
+      stay -= dt; reach += (Math.min(at(step), W) - reach) * Math.min(1, dt * 2.2);
+      if (stay <= 0) { if (step < items.length - 1) { mark(++step); stay = pause(step); } else intro = false; }
     } else reach += (goal - reach) * Math.min(1, dt * 5);
     draw(dt); go();
   }
@@ -258,7 +260,7 @@
     if (!run) { intro = false; reach = goal; mark(sel); cancelAnimationFrame(raf); raf = 0; draw(0); } else { last = performance.now(); go(); }
   });
   document.addEventListener("visibilitychange", function () { last = performance.now(); go(); });
-  mark(intro ? 0 : sel); size(); if (calm) { reach = goal; draw(0); }
+  mark(intro ? 0 : sel); stay = pause(0) + .8; size(); if (calm) { reach = goal; draw(0); }
   sheet.src = stage.getAttribute("data-spin");
   new ResizeObserver(function () { if (Math.abs(stage.clientWidth - W) > 1 || Math.abs(stage.clientHeight - H) > 1) size(); }).observe(stage);
   new IntersectionObserver(function (e) { seen = e[0].isIntersecting; last = performance.now(); if (!seen && raf) { cancelAnimationFrame(raf); raf = 0; } go(); }).observe(stage);
