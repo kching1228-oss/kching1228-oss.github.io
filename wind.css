@@ -18,7 +18,7 @@
 .throw::before, .throw::after { content:""; flex:1; height:13px; background:linear-gradient(var(--dim),var(--dim)) center/100% 1px no-repeat; }
 .throw::before { border-left:1px solid var(--dim); } .throw::after { border-right:1px solid var(--dim); }
 .throw b { font:600 1.9rem/1 "Barlow Digits",system-ui,sans-serif; margin:0 4px; vertical-align:-.12em; }
-.yrs { position:relative; list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(13,1fr); }
+.yrs { position:relative; list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(var(--n),1fr); }
 .yrs li { display:contents; }
 .yrs button { grid-row:1; position:relative; font:600 1.2rem/1 "Barlow Digits",system-ui,sans-serif; color:var(--dim); background:none; border:0; padding:16px 0 14px; min-height:48px; cursor:pointer; font-variant-numeric:tabular-nums; }
 .yrs button::before { content:""; position:absolute; left:50%; bottom:100%; width:1px; height:calc(var(--s)*.1); background:linear-gradient(transparent,#4d7888); transition:height .35s; }
@@ -57,8 +57,8 @@ html:not(.js) .yrs { display:block; } html:not(.js) .yrs p { visibility:visible;
   .stage h2 { position:relative; width:auto; height:auto; clip-path:none; margin-bottom:12px; }
   .throw { left:calc(var(--s)*.84); right:12px; top:calc(var(--s)*.1); gap:6px; font-size:.85rem; } .throw .what { display:none; } .throw b { font-size:1.25rem; margin:0 2px; }
   .tech .table:has(.code) th:first-child { width:6.5em; }
-  .yrs { grid-template-columns:repeat(7,1fr); }
-  .yrs li:nth-child(n+8) button { grid-row:2; } .yrs p { grid-row:3; min-height:4.8em; }
+  .yrs { grid-template-columns:repeat(var(--m),1fr); }
+  .yrs [data-row2] button { grid-row:2; } .yrs p { grid-row:3; min-height:4.8em; }
   .yrs button { padding:13px 0 11px; min-height:44px; } .yrs button::before { display:none; }
   .yrs button::after { top:0; }
   .halt { left:auto; right:var(--pad); bottom:auto; top:calc(var(--s)*.735 - 26px); }
