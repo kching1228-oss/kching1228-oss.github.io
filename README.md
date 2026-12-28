@@ -37,6 +37,7 @@
 - `fan-standards.html`：風機標準與認證
 - `inquiry.html`：維修與詢價需求單
 - `style.css`：版面樣式
+- `wind.css`：順光實績頁（`shun-kuang.html`）專用樣式
 - `llms.txt`：純文字摘要
 - `googlee6d436257cf35f42.html`：Google Search Console 驗證檔，不可刪除
 - `0ad4bdcd51f0ff989305c56a4399c818.txt`、`.github/workflows/indexnow.yml`：網頁更新後自動通知 Bing 等搜尋引擎

@@ -127,25 +127,146 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=c85374f7">
+<link rel="stylesheet" href="style.css?v=c0004ac8">
+<link rel="stylesheet" href="wind.css?v=1d311c9b">
 <script>document.documentElement.className="js"</script>
 </head>
-<body>
+<body class="tech">
 <div class="nav"><div class="w"><a class="brand" href="./"><img src="img/sk-logo.svg" alt="順光 SK 商標" width="59" height="28">順光風機</a><nav id="menu" aria-label="主選單"><a class="ka" href="fan-repair.html">風機維修</a><a class="ka" href="maintenance-contract.html">保養合約</a><a class="ka" href="custom-fan.html">設備製造</a><a class="ka" href="fan-selection.html">風機怎麼選</a><a class="ka" href="unit-converter.html">單位換算</a><a class="ka" href="fan-products.html">產品系列</a><a class="ka" href="fan-encyclopedia.html">風機百科</a><a href="shun-kuang.html" aria-current="page">順光實績</a></nav><a class="tel" href="tel:+886222696111">02-2269-6111</a><button type="button" aria-expanded="false" aria-controls="menu" onclick="this.setAttribute('aria-expanded',this.closest('.nav').classList.toggle('open'))">選單</button></div></div>
-<header class="top pic"><div class="w"><div>
-<h1><span>順光做風機，</span><span>六十多年了</span></h1>
-<p class="lead ka">1963年成立，產品全部台灣製造。1993年以來，製造約10萬台大型風機。</p>
-<p class="who">順光創新股份有限公司　工程部　吳家慶</p>
-</div><figure><img src="img/jet.webp?v=544373" alt="順光 SJF-300 噴流風機立體示意圖：米白機筒、保護網、橙色鼻錐、六片扇葉和吊架" width="1400" height="1150"><figcaption>順光 SJF-300 噴流風機，立體示意圖</figcaption></figure></div></header>
-<main class="wrap">
-<nav class="toc" aria-label="本頁目錄"><details open><summary><h2 class="ka">本頁內容</h2></summary><ul><li><a class="ka" href="#s1">對你的社區或公司，有什麼差別？</a></li><li><a class="ka" href="#s2">順光做過多少台風機？</a></li><li><a class="ka" href="#s3">順光的沿革</a></li><li><a class="ka" href="#s4">哪些單位用過順光？</a></li><li><a class="ka" href="#s5">哪些型號有 MIT 微笑標章？</a></li><li><a class="ka" href="#s6">專利、認證和研發</a></li><li><a class="ka" href="#s7">順光創新和順光股份，要找哪一家？</a></li><li><a class="ka" href="#faq">常見問題</a></li></ul></details><script>if(innerWidth<1080)document.querySelector(".toc details").open=false</script></nav>
-<p>順光是台灣的風機製造廠。1958年從順光行起步，1963年由林耕嶺創辦順光電機有限公司，生產住宅、產業機電和空調通風用的風機。現在需要維修、保養或製造設備，可以直接找順光創新工程部的吳家慶。</p>
+<header class="wind">
+<div class="head"><h1><span>順光做風機，</span><span>六十多年了</span></h1>
+<div><p class="lead ka">1963年成立，產品全部台灣製造。1993年以來，製造約10萬台大型風機。</p>
+<p class="who">順光創新股份有限公司　工程部　吳家慶</p></div></div>
+<section class="stage" id="s3" data-spin="img/jet-spin.webp?v=68e8c3">
+<figure class="rig"><img src="img/jet-night.webp?v=ef06ba" alt="順光 SJF-300 噴流風機立體示意圖：左邊大口裝保護網和橙色鼻錐，是進風口；右邊收小的一端是出風口" width="1100" height="1100"><canvas id="spin" aria-hidden="true"></canvas></figure>
+<canvas id="air" aria-hidden="true"></canvas>
+<p class="throw"><span><span class="what">SJF-300 噴射距離</span>約<b>20</b>公尺</span></p>
+<h2 class="ka">順光的沿革</h2>
+<ol class="yrs">
+<li><button type="button">1958</button><p>順光行創立</p></li>
+<li><button type="button">1963</button><p>林耕嶺創辦順光電機有限公司</p></li>
+<li><button type="button">1977</button><p>與日本金子農機合作，名列台灣500大製造業</p></li>
+<li><button type="button">1985</button><p>如意型衛浴換氣機大量用在太平洋建設和國泰建設的建案</p></li>
+<li><button type="button">1997</button><p>箱型噴流風機取得 ISO 9001 品保系統認證</p></li>
+<li><button type="button">2002</button><p>噴流風機用在隧道和停車場接力通風，並承接台北市停車管理處、金門軍防部和中鋼的採購案</p></li>
+<li><button type="button">2004</button><p>在江蘇無錫設立順光風機</p></li>
+<li><button type="button">2010</button><p>董事長林耕嶺獲頒國際傑出發明家，共有7項風機相關專利</p></li>
+<li><button type="button">2011</button><p>噴流循環扇銷售到韓國</p></li>
+<li><button type="button">2012</button><p>工商時報報導，全熱換氣機已賣到澳洲，循環扇已賣到日本</p></li>
+<li><button type="button">2023</button><p>成立60周年，林志宏接任董事長</p></li>
+<li><button type="button">2025</button><p>總部搬進新北市土城區的「順光天下」</p></li>
+<li><button type="button">現在</button><p>繼續在台灣製造風機，各廠牌都能修，全台灣都可以到場</p></li>
+</ol>
+<button type="button" class="halt" id="halt" aria-label="暫停動畫"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2h4v14H4zM10 2h4v14h-4z"/></svg></button>
+</section>
 <dl class="facts">
 <div><dt>順光電機成立</dt><dd>1963<small>年</small></dd></div>
 <div><dt>1993年以來製造的大型風機</dt><dd><small>約</small>10<small>萬台</small></dd></div>
 <div><dt>做過最大的一台風機</dt><dd>175<small>馬力</small></dd></div>
 <div><dt>有效的 MIT 微笑標章</dt><dd>67<small>個型號</small></dd></div>
 </dl>
+<p class="src">沿革依順光官網和工商時報的報導整理，來源列在本頁最下面。風機是 SJF-300 噴流風機的立體示意圖，噴射距離約20公尺是型錄標示的數字，氣流是示意動畫。</p>
+</header>
+<script>// 順光的歷史與實績：風機一啟動，空氣從左邊大口（鼻錐那一端）吸進去，從右邊小口吹出來，吹到哪一年就亮到哪一年。最後一格「現在」會一直吹出畫面。
+// 氣流是示意動畫，不是流場計算結果。M 是 blender/jet_night.py 輸出的 cam.json（模型座標換成圖上位置）。
+(function () {
+  var M = [0.07648, -0.00182, -0.27308, 0.48475, -0.03055, -0.28159, -0.0141, 0.52826, -0.08165, -0.00364, -0.03767, 1.0], BOX = [0.17, 0.24364, 0.37364, 0.82364], N = 12;
+  var stage = document.querySelector(".stage"), air = document.getElementById("air"), rig = stage.querySelector(".rig"), spin = document.getElementById("spin"), body = rig.querySelector("img"),
+      halt = document.getElementById("halt"), items = [].slice.call(stage.querySelectorAll(".yrs li")), c = air.getContext("2d"), sc = spin.getContext("2d");
+  var calm = matchMedia("(prefers-reduced-motion:reduce)").matches, W, H, lines = [], base = document.createElement("canvas"), front = document.createElement("canvas"), dpr, x0;
+  var fan, reach = 0, goal = 0, sel = items.length - 1, intro = !calm, omega = 0, ang = 0, run = !calm, seen = false, last = 0, raf = 0;
+  function rnd(i) { var s = Math.sin(i * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s); }
+  function proj(x, y, z) { var w = M[8] * x + M[9] * y + M[10] * z + M[11]; return [(M[0] * x + M[1] * y + M[2] * z + M[3]) / w, (M[4] * x + M[5] * y + M[6] * z + M[7]) / w]; }
+  // 顏色代表風速：出風口最快（橙），越遠越慢（藍），像流場分析圖
+  var ramp = [[24, 84, 108], [38, 132, 164], [92, 205, 214], [205, 240, 226], [255, 205, 130], [255, 140, 50]], B = 24, tint = [];
+  for (var b = 0; b < B; b++) { var q = b / (B - 1) * 4.999, k = Math.floor(q), f = q - k; tint.push("rgb(" + [0, 1, 2].map(function (j) { return Math.round(ramp[k][j] + (ramp[k + 1][j] - ramp[k][j]) * f); }) + ")"); }
+  function size() {
+    var r = stage.getBoundingClientRect(), g = rig.getBoundingClientRect(), S = g.width, ox = g.left - r.left, oy = g.top - r.top;
+    dpr = Math.min(devicePixelRatio || 1, 1.75); W = r.width; H = r.height;
+    air.width = base.width = Math.round(W * dpr); air.height = base.height = Math.round(H * dpr);
+    spin.style.left = BOX[0] * 100 + "%"; spin.style.top = BOX[1] * 100 + "%"; spin.style.width = (BOX[2] - BOX[0]) * 100 + "%"; spin.style.height = (BOX[3] - BOX[1]) * 100 + "%";
+    x0 = ox + S * .8; fan = [ox, oy, S]; lines = [];
+    var n = W < 700 ? 90 : 170, m2 = W < 700 ? 44 : 70;
+    for (var i = 0; i < n + m2; i++) {
+      var out = i < n, k = out ? i : i - n, r0 = Math.sqrt((k + .5) / (out ? n : m2)) * (out ? .6 : .9), th = k * 2.39996, P = [], V = [];
+      for (var j = 0; j < (out ? 150 : 60); j++) {
+        var d = out ? 19 * Math.pow(j / 149, 1.3) : 5.2 * Math.pow(1 - j / 59, 1.2), rr, z;  // d＝離風機多遠
+        z = out ? -1 - d : .9 + d; rr = r0 * (out ? 1 + .062 * d : 1 + .3 * d);  // 平順的層流：每條線只慢慢張開，不扭轉、不抖動
+        var p = proj(rr * Math.cos(th), rr * Math.sin(th), z);
+        P.push(ox + p[0] * S, oy + p[1] * S); V.push(out ? Math.exp(-.13 * d) * (1.05 - .5 * r0) : .62 * Math.exp(-.55 * d));
+        if (out && P[2 * j] > W + 60) break;
+      }
+      var m = V.length, pulses = [], c3 = out ? 3 : 2; for (j = 0; j < c3; j++) pulses.push((rnd(i * 7 + j) + j) / c3 * m);
+      lines.push({ P: P, V: V, m: m, u: pulses, out: out });
+    }
+    front.width = air.width; front.height = air.height; trace(base.getContext("2d"), true); trace(front.getContext("2d"), false);
+    goal = at(sel); if (!intro) reach = goal; draw(0);
+  }
+  function shade(v) { return tint[Math.max(0, Math.min(B - 1, Math.round(v * (B - 1))))]; }
+  function at(i) {  // 氣流要吹到哪裡：桌機對準年份，手機依比例
+    if (i === items.length - 1) return W + 160;
+    if (W <= 820) return x0 + (W - x0) * (.3 + .7 * i / (items.length - 1));
+    var r = items[i].firstElementChild.getBoundingClientRect(); return r.left + r.width / 2 - stage.getBoundingClientRect().left;
+  }
+  function mark(i) { items.forEach(function (li, j) { li.className = j === i ? "on past" : j < i ? "past" : ""; j === i ? li.firstElementChild.setAttribute("aria-current", "true") : li.firstElementChild.removeAttribute("aria-current"); }); }
+  function pick(i) { intro = false; sel = i; goal = at(i); mark(i); if (!run || calm) { reach = goal; draw(0); } }
+  function flow(ctx, out, dt) {
+    var pile = []; for (var b = 0; b < B; b++) pile.push([]);
+    lines.forEach(function (l) { if (l.out !== out) return; l.u.forEach(function (u, n) {
+      var i = Math.floor(u), v = l.V[Math.min(i, l.m - 1)], tail = 9 + Math.round(20 * v);
+      if (i < l.m - 1) pile[Math.max(0, Math.min(B - 1, Math.round(v * (B - 1))))].push(l.P, Math.max(0, i - tail), i, u - i);
+      u += dt * omega * 46 * (.35 + .65 * v); l.u[n] = u > l.m ? u - l.m : u;
+    }); });
+    [[1, .2], [.6, .3], [.25, .45]].forEach(function (pass) { pile.forEach(function (s, b) {
+      if (!s.length) return; ctx.strokeStyle = tint[b]; ctx.globalAlpha = pass[1]; ctx.lineWidth = 1 + b / B * .6; ctx.beginPath();
+      for (var n = 0; n < s.length; n += 4) { var P = s[n], e = s[n + 2], a = Math.round(e - (e - s[n + 1]) * pass[0]); ctx.moveTo(P[2 * a], P[2 * a + 1]); for (var k = a + 1; k <= e; k++) ctx.lineTo(P[2 * k], P[2 * k + 1]); ctx.lineTo(P[2 * e] + (P[2 * e + 2] - P[2 * e]) * s[n + 3], P[2 * e + 1] + (P[2 * e + 3] - P[2 * e + 1]) * s[n + 3]); }
+      ctx.stroke();
+    }); });
+    ctx.globalAlpha = 1;
+  }
+  function trace(ctx, out) {  // 淡淡的流線
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H); ctx.globalCompositeOperation = "lighter"; ctx.lineWidth = .8; ctx.globalAlpha = .17;
+    lines.forEach(function (l) { if (l.out === out) for (var j = 0; j + 4 < l.m; j += 4) { ctx.strokeStyle = shade(l.V[j]); ctx.beginPath(); for (var k = j; k <= j + 4; k++) ctx.lineTo(l.P[2 * k], l.P[2 * k + 1]); ctx.stroke(); } });
+  }
+  function draw(dt) {
+    var plain = function () { c.setTransform(1, 0, 0, 1, 0, 0); }, scaled = function () { c.setTransform(dpr, 0, 0, dpr, 0, 0); };
+    plain(); c.globalCompositeOperation = "source-over"; c.clearRect(0, 0, air.width, air.height); c.drawImage(base, 0, 0);
+    scaled(); c.globalCompositeOperation = "lighter"; c.lineCap = "round"; flow(c, true, dt);
+    // 超過選到的年份就淡掉；下緣也淡掉，年份和說明才看得清楚
+    c.globalCompositeOperation = "destination-in"; var g = c.createLinearGradient(reach - 130, 0, reach + 10, 0); g.addColorStop(0, "#000"); g.addColorStop(1, "transparent"); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    var y = (W <= 820 ? stage.querySelector("h2") : items[0].firstElementChild).getBoundingClientRect().top - stage.getBoundingClientRect().top;
+    g = c.createLinearGradient(0, y - 90, 0, y - 4); g.addColorStop(0, "#000"); g.addColorStop(1, "transparent"); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    if (body.complete && body.naturalWidth) { c.globalCompositeOperation = "destination-out"; c.drawImage(body, fan[0], fan[1], fan[2], fan[2]); }  // 出風在風機後面，被機身擋住
+    plain(); c.globalCompositeOperation = "lighter"; c.drawImage(front, 0, 0); scaled(); flow(c, false, dt);
+    if (sheet.width && dt >= 0) { var fw = sheet.width / N, i = Math.floor(ang) % N; if (spin.width !== fw) { spin.width = fw; spin.height = sheet.height; } sc.clearRect(0, 0, fw, sheet.height); sc.drawImage(sheet, i * fw, 0, fw, sheet.height, 0, 0, fw, sheet.height); }
+  }
+  function tick(t) {
+    raf = 0; var dt = Math.min(.05, (t - last) / 1000 || 0); last = t;
+    omega += (1 - omega) * Math.min(1, dt * 1.6); ang += dt * omega * 88;
+    if (intro) {  // 進場：氣流一路吹過每個年份
+      reach = Math.max(reach, x0) + dt * omega * (W - x0) / 2.6; var n = 0; items.forEach(function (_, i) { if (at(i) - (i === items.length - 1 ? 200 : 0) <= reach) n = i; }); mark(n);
+      if (reach >= goal) { intro = false; mark(sel); }
+    } else reach += (goal - reach) * Math.min(1, dt * 5);
+    draw(dt); go();
+  }
+  function go() { if (run && seen && !document.hidden && !raf) raf = requestAnimationFrame(tick); }
+  var sheet = new Image(); sheet.onload = function () { draw(0); }; if (!body.complete) body.addEventListener("load", function () { draw(0); });
+  items.forEach(function (li, i) { li.firstElementChild.addEventListener("click", function () { pick(i); }); });
+  stage.querySelector(".yrs").addEventListener("keydown", function (e) { var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0, i = items.indexOf(document.activeElement.parentNode) + d; if (d && items[i]) { e.preventDefault(); items[i].firstElementChild.focus(); pick(i); } });
+  halt.addEventListener("click", function () {
+    run = !run; halt.setAttribute("aria-label", run ? "暫停動畫" : "播放動畫"); halt.querySelector("path").setAttribute("d", run ? "M4 2h4v14H4zM10 2h4v14h-4z" : "M4 2l12 7-12 7z");
+    if (!run) { intro = false; reach = goal; mark(sel); cancelAnimationFrame(raf); raf = 0; draw(0); } else { last = performance.now(); go(); }
+  });
+  document.addEventListener("visibilitychange", function () { last = performance.now(); go(); });
+  mark(intro ? 0 : sel); size(); if (calm) { reach = goal; draw(0); }
+  sheet.src = stage.getAttribute("data-spin");
+  new ResizeObserver(function () { if (Math.abs(stage.clientWidth - W) > 1 || Math.abs(stage.clientHeight - H) > 1) size(); }).observe(stage);
+  new IntersectionObserver(function (e) { seen = e[0].isIntersecting; last = performance.now(); if (!seen && raf) { cancelAnimationFrame(raf); raf = 0; } go(); }).observe(stage);
+})();
+</script>
+<main class="wrap">
+<nav class="toc" aria-label="本頁目錄"><details open><summary><h2 class="ka">本頁內容</h2></summary><ul><li><a class="ka" href="#s1">對你的社區或公司，有什麼差別？</a></li><li><a class="ka" href="#s2">順光做過多少台風機？</a></li><li><a class="ka" href="#s3">順光的沿革</a></li><li><a class="ka" href="#s4">哪些單位用過順光？</a></li><li><a class="ka" href="#s5">哪些型號有 MIT 微笑標章？</a></li><li><a class="ka" href="#s6">專利、認證和研發</a></li><li><a class="ka" href="#s7">順光創新和順光股份，要找哪一家？</a></li><li><a class="ka" href="#faq">常見問題</a></li></ul></details><script>if(innerWidth<1080)document.querySelector(".toc details").open=false</script></nav>
+<p>順光是台灣的風機製造廠。1958年從順光行起步，1963年由林耕嶺創辦順光電機有限公司，生產住宅、產業機電和空調通風用的風機。現在需要維修、保養或製造設備，可以直接找順光創新工程部的吳家慶。</p>
 <section id="s1">
 <h2 class="ka">對你的社區或公司，有什麼差別？</h2>
 <ul>
@@ -166,38 +287,18 @@
 </tbody></table></div>
 <p>以上依順光歷年的製造通知單和訂單統計，已扣除重複，數量是約數。大型風機指箱型、離心、軸流和噴流這類風機，不包括循環扇和浴室抽風機等家電。</p>
 </section>
-<section id="s3">
-<h2 class="ka">順光的沿革</h2>
-<div class="table"><table>
-<thead><tr><th scope="col">年份</th><th scope="col">重要紀錄</th></tr></thead>
-<tbody>
-<tr><th scope="row">1958</th><td>順光行創立</td></tr>
-<tr><th scope="row">1963</th><td>林耕嶺創辦順光電機有限公司</td></tr>
-<tr><th scope="row">1977</th><td>與日本金子農機合作，名列台灣500大製造業</td></tr>
-<tr><th scope="row">1985</th><td>如意型衛浴換氣機大量用在太平洋建設和國泰建設的建案</td></tr>
-<tr><th scope="row">1997</th><td>箱型噴流風機取得 ISO 9001 品保系統認證</td></tr>
-<tr><th scope="row">2002</th><td>噴流風機用在隧道和停車場接力通風，並承接台北市停車管理處、金門軍防部和中鋼的採購案</td></tr>
-<tr><th scope="row">2004</th><td>在江蘇無錫設立順光風機</td></tr>
-<tr><th scope="row">2010</th><td>董事長林耕嶺獲頒國際傑出發明家，共有7項風機相關專利</td></tr>
-<tr><th scope="row">2011</th><td>噴流循環扇銷售到韓國</td></tr>
-<tr><th scope="row">2012</th><td>工商時報報導，全熱換氣機已賣到澳洲，循環扇已賣到日本</td></tr>
-<tr><th scope="row">2023</th><td>成立60周年，林志宏接任董事長</td></tr>
-<tr><th scope="row">2025</th><td>總部搬進新北市土城區的「順光天下」</td></tr>
-</tbody></table></div>
-<p>以上依順光官網和工商時報的報導整理，來源列在本頁最下面。</p>
-</section>
 <section id="s4">
 <h2 class="ka">哪些單位用過順光？</h2>
 <p>順光官網的工程實績頁，列出了公家單位和企業客戶，下面是其中一部分：</p>
 <div class="table"><table>
 <thead><tr><th scope="col">類型</th><th scope="col">單位</th></tr></thead>
 <tbody>
-<tr><th scope="row">交通</th><td>台北捷運、台灣高鐵、台灣鐵路、中華航空、臺北市停車管理工程處</td></tr>
-<tr><th scope="row">政府機關</th><td>台北市政府、內政部警政署、勞動部勞工保險局、桃園市政府住宅發展處、臺灣臺北地方法院</td></tr>
-<tr><th scope="row">公共服務和學校</th><td>台灣電力公司、中華郵政、臺灣銀行、國立臺灣大學、臺北市立動物園</td></tr>
-<tr><th scope="row">電子和科技</th><td>台積電、聯電、日月光、鴻海、聯發科、友達、群創、華碩、光寶</td></tr>
-<tr><th scope="row">工業和工程</th><td>中鋼集團、台塑企業、台玻、華新麗華、三陽工業、中鼎</td></tr>
-<tr><th scope="row">飯店、食品和零售</th><td>台北國賓、福華、統一企業、7-ELEVEN、星巴克</td></tr>
+<tr><th scope="row">交通</th><td><ul class="chips"><li>台北捷運</li><li>台灣高鐵</li><li>台灣鐵路</li><li>中華航空</li><li>臺北市停車管理工程處</li></ul></td></tr>
+<tr><th scope="row">政府機關</th><td><ul class="chips"><li>台北市政府</li><li>內政部警政署</li><li>勞動部勞工保險局</li><li>桃園市政府住宅發展處</li><li>臺灣臺北地方法院</li></ul></td></tr>
+<tr><th scope="row">公共服務和學校</th><td><ul class="chips"><li>台灣電力公司</li><li>中華郵政</li><li>臺灣銀行</li><li>國立臺灣大學</li><li>臺北市立動物園</li></ul></td></tr>
+<tr><th scope="row">電子和科技</th><td><ul class="chips"><li>台積電</li><li>聯電</li><li>日月光</li><li>鴻海</li><li>聯發科</li><li>友達</li><li>群創</li><li>華碩</li><li>光寶</li></ul></td></tr>
+<tr><th scope="row">工業和工程</th><td><ul class="chips"><li>中鋼集團</li><li>台塑企業</li><li>台玻</li><li>華新麗華</li><li>三陽工業</li><li>中鼎</li></ul></td></tr>
+<tr><th scope="row">飯店、食品和零售</th><td><ul class="chips"><li>台北國賓</li><li>福華</li><li>統一企業</li><li>7-ELEVEN</li><li>星巴克</li></ul></td></tr>
 </tbody></table></div>
 <p>官網只列出單位名稱，沒有說明每個單位用的機種和年份。想看完整的清單，請到<a class="ka" href="https://www.shun-kuang.com.tw/about/engineering-achievements">順光官網的工程實績</a>。</p>
 </section>
@@ -207,11 +308,11 @@
 <div class="table"><table>
 <thead><tr><th scope="col">產品</th><th scope="col">有效的型號</th></tr></thead>
 <tbody>
-<tr><th scope="row">循環扇</th><td><span class="nb">SK-250</span>、<span class="nb">SK-250A</span>、<span class="nb">SK-255</span>、<span class="nb">SK-290</span>、<span class="nb">SK-295</span>、<span class="nb">SK-330</span>、<span class="nb">SK-290DC</span>、<span class="nb">SK-300RS</span>-DC、<span class="nb">SK-525DC</span>、<span class="nb">SK-529DC</span>、<span class="nb">SK-530DC</span>、<span class="nb">SK-533DC</span>、<span class="nb">SK-525GHC</span>、<span class="nb">SK-529GHC</span>、<span class="nb">SK-530GHC</span>、<span class="nb">JF-255</span>、<span class="nb">JF-295</span>、<span class="nb">JF-250G</span>、<span class="nb">JF-250GH</span>、<span class="nb">JF-250GHC</span>、<span class="nb">JF-290GHC</span>、<span class="nb">JF-300G</span>、<span class="nb">JF-300GH</span>、<span class="nb">JF-300GHC</span>、<span class="nb">JF-300GHN</span>、<span class="nb">JF-330G</span>、<span class="nb">JF-330GHC</span></td></tr>
-<tr><th scope="row">浴室抽風機</th><td><span class="nb">SWF-15</span>、<span class="nb">SWF-15H</span>、<span class="nb">SWF-20</span>、<span class="nb">SWF-20H</span>、<span class="nb">SWF-28</span>、<span class="nb">SWF-28H</span>、<span class="nb">SWF-32</span>、<span class="nb">SWF-32H</span>、<span class="nb">SWF-35</span>、<span class="nb">SWF-35H</span>、<span class="nb">SWF-45</span>、<span class="nb">SWF-45H</span>、<span class="nb">SWF-50</span>、<span class="nb">SWF-50H</span></td></tr>
-<tr><th scope="row">換氣壁扇</th><td><span class="nb">SWB-10</span>、<span class="nb">SWB-10H</span>、<span class="nb">SWB-12</span>、<span class="nb">SWB-12H</span>、<span class="nb">SWB-14</span>、<span class="nb">SWB-14H</span>、<span class="nb">SWB-16</span>、<span class="nb">SWB-16H</span>、<span class="nb">STA-12</span>、<span class="nb">STA-12H</span>、<span class="nb">STA-14</span>、<span class="nb">STA-14H</span>、<span class="nb">STA-16</span>、<span class="nb">STA-16H</span>、<span class="nb">STA-18</span>、<span class="nb">STA-18H</span>、<span class="nb">JFB-14</span>、<span class="nb">JFB-14H</span>、<span class="nb">JFB-16</span>、<span class="nb">JFB-16H</span></td></tr>
-<tr><th scope="row">掛壁循環扇</th><td><span class="nb">SW-14</span>、<span class="nb">SW-16</span>、<span class="nb">SW-250</span>、<span class="nb">SW-300</span>、<span class="nb">SW-310</span></td></tr>
-<tr><th scope="row">旋轉吊扇</th><td><span class="nb">HF-16</span></td></tr>
+<tr><th scope="row">循環扇<span class="qty">27個型號</span></th><td><ul class="chips code"><li>SK-250</li><li>SK-250A</li><li>SK-255</li><li>SK-290</li><li>SK-295</li><li>SK-330</li><li>SK-290DC</li><li>SK-300RS-DC</li><li>SK-525DC</li><li>SK-529DC</li><li>SK-530DC</li><li>SK-533DC</li><li>SK-525GHC</li><li>SK-529GHC</li><li>SK-530GHC</li><li>JF-255</li><li>JF-295</li><li>JF-250G</li><li>JF-250GH</li><li>JF-250GHC</li><li>JF-290GHC</li><li>JF-300G</li><li>JF-300GH</li><li>JF-300GHC</li><li>JF-300GHN</li><li>JF-330G</li><li>JF-330GHC</li></ul></td></tr>
+<tr><th scope="row">浴室抽風機<span class="qty">14個型號</span></th><td><ul class="chips code"><li>SWF-15</li><li>SWF-15H</li><li>SWF-20</li><li>SWF-20H</li><li>SWF-28</li><li>SWF-28H</li><li>SWF-32</li><li>SWF-32H</li><li>SWF-35</li><li>SWF-35H</li><li>SWF-45</li><li>SWF-45H</li><li>SWF-50</li><li>SWF-50H</li></ul></td></tr>
+<tr><th scope="row">換氣壁扇<span class="qty">20個型號</span></th><td><ul class="chips code"><li>SWB-10</li><li>SWB-10H</li><li>SWB-12</li><li>SWB-12H</li><li>SWB-14</li><li>SWB-14H</li><li>SWB-16</li><li>SWB-16H</li><li>STA-12</li><li>STA-12H</li><li>STA-14</li><li>STA-14H</li><li>STA-16</li><li>STA-16H</li><li>STA-18</li><li>STA-18H</li><li>JFB-14</li><li>JFB-14H</li><li>JFB-16</li><li>JFB-16H</li></ul></td></tr>
+<tr><th scope="row">掛壁循環扇<span class="qty">5個型號</span></th><td><ul class="chips code"><li>SW-14</li><li>SW-16</li><li>SW-250</li><li>SW-300</li><li>SW-310</li></ul></td></tr>
+<tr><th scope="row">旋轉吊扇<span class="qty">1個型號</span></th><td><ul class="chips code"><li>HF-16</li></ul></td></tr>
 </tbody></table></div>
 <p>標章登記的公司是順光股份有限公司，有效期限依型號不同，從2027年2月到2029年11月。採購需要證明時，請用型號在<a class="ka" href="https://keid.nat.gov.tw/mittw/products/prod_more?id=225276">經濟部 MIT 微笑標章網站</a>查最新狀態。</p>
 <p>箱型、離心和軸流這類大型風機不在這份名單裡，但同樣在台灣製造。</p>

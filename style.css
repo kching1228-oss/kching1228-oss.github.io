@@ -299,4 +299,9 @@ p, li, dd, td { text-wrap:pretty; }
 .facts dd { order:1; font-size:clamp(2.1rem,4.4vw,3.1rem); font-weight:700; line-height:1.2; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .facts small { font-size:1.05rem; font-weight:600; margin:0 4px; }
 .facts small:first-child:not(:only-child) { margin-left:0; }
+/* 首頁：和順光實績頁同一組深色 */
+.home .facts { background:#06222e; color:#fff; border-radius:28px; padding:clamp(28px,4vw,52px) clamp(24px,4vw,52px) clamp(28px,3.4vw,44px); margin-top:clamp(40px,5vw,64px); }
+.home .facts div { border-top:1px solid #4d7888; }
+.home .facts dt { color:#b9d0d9; }
+.home .facts dd { font-size:clamp(2.1rem,5vw,3.9rem); line-height:1.15; }
 @media (max-width:900px) { .facts { grid-template-columns:1fr 1fr; gap:26px 24px; } }

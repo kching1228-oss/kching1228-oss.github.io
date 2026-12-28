@@ -1,0 +1,76 @@
+/* 順光的歷史與實績（shun-kuang.html）專用：噴流風機把年份一路吹出來（左邊大口進風、右邊小口出風） */
+@font-face { font-family:"Barlow Digits"; src:url("img/barlow-digits.woff2") format("woff2"); font-weight:600; font-display:swap; unicode-range:U+30-39,U+2C,U+2E; }
+:root { --night:#06222e; --night2:#0b3444; --ice:#b9d0d9; --dim:#8fb0bd; --warm:#ffb36b; }
+.tech .nav { background:var(--night); border-color:#1d4656; }
+.tech .nav .w { max-width:none; padding-left:max(24px,calc((100vw - 1320px)/2)); padding-right:max(24px,calc((100vw - 1320px)/2)); }
+.tech .nav a { color:#e8f1f4; }
+.tech .nav nav a:hover, .tech .nav nav a[aria-current] { color:#fff; box-shadow:inset 0 -2px var(--warm); }
+.tech .nav .tel { background:#fff; color:var(--night); }
+.tech .nav button { color:#fff; border-color:var(--dim); }
+.wind { background:var(--night); color:#fff; overflow:hidden; --pad:max(24px,calc((100vw - 1320px)/2)); }
+.wind .head { max-width:none; padding:clamp(40px,5vw,72px) var(--pad) clamp(28px,3.4vw,48px); display:grid; grid-template-columns:auto minmax(0,27em); justify-content:space-between; align-items:end; gap:20px 48px; }
+.wind h1 { font-size:clamp(2.35rem,6vw,5.2rem); font-weight:700; line-height:1.16; margin:0; }
+.wind h1 span { display:block; }
+.wind .lead { font-size:clamp(1.1rem,1.5vw,1.3rem); line-height:1.8; margin:0; }
+.wind .who { color:var(--ice); margin:8px 0 0; }
+
+.stage { --s:min(40vw,540px); position:relative; border-top:1px solid #2b5a6b; padding:0 var(--pad) 0 calc(var(--pad) + var(--s)*.99); min-height:calc(var(--s)*.94); display:flex; flex-direction:column; justify-content:flex-end; }
+.stage > canvas { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.rig { position:absolute; left:calc(var(--pad) + var(--s)*.1); top:calc(var(--s)*-.158); width:var(--s); height:var(--s); margin:0; }
+.rig img { display:block; width:100%; height:100%; }
+.rig canvas { position:absolute; }
+.stage h2 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); margin:0; font-size:1.05rem; font-weight:600; color:var(--ice); }
+/* 吹送距離：像工程圖的尺寸線，從出風口量到右邊 */
+.throw { position:absolute; left:calc(var(--pad) + var(--s)*.91); right:var(--pad); top:calc(var(--s)*.1); margin:0; display:flex; align-items:center; gap:16px; color:#fff; font-size:1.05rem; font-weight:600; line-height:1; white-space:nowrap; }
+.throw::before, .throw::after { content:""; flex:1; height:13px; background:linear-gradient(var(--dim),var(--dim)) center/100% 1px no-repeat; }
+.throw::before { border-left:1px solid var(--dim); } .throw::after { border-right:1px solid var(--dim); }
+.throw b { font:600 1.9rem/1 "Barlow Digits",system-ui,sans-serif; margin:0 4px; vertical-align:-.12em; }
+.yrs { position:relative; list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(13,1fr); }
+.yrs li { display:contents; }
+.yrs button { grid-row:1; position:relative; font:600 1.2rem/1 "Barlow Digits",system-ui,sans-serif; color:var(--dim); background:none; border:0; padding:16px 0 14px; min-height:48px; cursor:pointer; font-variant-numeric:tabular-nums; }
+.yrs button::before { content:""; position:absolute; left:50%; bottom:100%; width:1px; height:calc(var(--s)*.1); background:linear-gradient(transparent,#4d7888); transition:height .35s; }
+.yrs button::after { content:""; position:absolute; left:50%; top:-3px; width:7px; height:7px; margin-left:-3px; border-radius:50%; background:#4d7888; }
+.yrs .past button { color:#e8f1f4; }
+.yrs .past button::after { background:var(--ice); }
+.yrs button:hover { color:#fff; }
+.yrs .on button { color:var(--warm); }
+.yrs .on button::before { height:calc(var(--s)*.34); background:linear-gradient(transparent,var(--warm)); }
+.yrs .on button::after { background:var(--warm); }
+.yrs p { grid-row:2; grid-column:1/-1; margin:0; padding:14px 0 0; min-height:4.6em; font-size:clamp(1.3rem,2.1vw,1.85rem); font-weight:600; line-height:1.5; text-wrap:balance; visibility:hidden; }
+.yrs .on p { visibility:visible; }
+html:not(.js) .yrs { display:block; } html:not(.js) .yrs p { visibility:visible; min-height:0; font-size:1.1rem; padding:0 0 12px; }
+.halt { position:absolute; left:var(--pad); bottom:16px; width:44px; height:44px; border:1px solid #4d7888; border-radius:50%; background:none; color:#fff; display:grid; place-items:center; cursor:pointer; padding:0; }
+.halt svg { width:16px; height:16px; fill:currentColor; }
+.wind .facts { margin:0; padding:clamp(36px,4vw,56px) var(--pad) 0; }
+.wind .facts div { border-top:1px solid #4d7888; }
+.wind .facts dt { color:var(--ice); }
+.wind .facts dd { font-size:clamp(2.7rem,5.4vw,4.6rem); font-family:"Barlow Digits",system-ui,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif; font-weight:600; line-height:1.1; }
+.wind .facts small { font-size:1.1rem; }
+.src { margin:0; padding:26px var(--pad) clamp(32px,4vw,48px); color:var(--dim); font-size:.92rem; line-height:1.7; }
+
+/* 內文：單位和型號排成一格一格，比較好找 */
+.tech .chips { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0; }
+.tech .chips li { margin:0; padding:5px 12px; background:var(--mist); border-radius:4px; font-size:1rem; line-height:1.6; white-space:nowrap; }
+.tech .chips.code { display:grid; grid-template-columns:repeat(auto-fill,minmax(8.2em,1fr)); gap:0 16px; }
+.tech .chips.code li { background:none; border-radius:0; padding:7px 0; border-bottom:1px solid var(--line); font-size:.98rem; font-variant-numeric:tabular-nums; }
+.tech .table:has(.code) th:first-child { width:9.5em; }
+.tech .qty { display:block; color:var(--mute); font-weight:400; font-size:.92rem; }
+
+@media (max-width:820px) {
+  .wind .head { grid-template-columns:1fr; gap:14px; padding-top:30px; padding-bottom:22px; }
+  .stage { --s:min(80vw,480px); padding:calc(var(--s)*.735) var(--pad) 0; min-height:0; }
+  .rig { left:calc(var(--s)*.02); }
+  .stage h2 { position:relative; width:auto; height:auto; clip-path:none; margin-bottom:12px; }
+  .throw { left:calc(var(--s)*.84); right:12px; top:calc(var(--s)*.1); gap:6px; font-size:.85rem; } .throw .what { display:none; } .throw b { font-size:1.25rem; margin:0 2px; }
+  .tech .table:has(.code) th:first-child { width:6.5em; }
+  .yrs { grid-template-columns:repeat(7,1fr); }
+  .yrs li:nth-child(n+8) button { grid-row:2; } .yrs p { grid-row:3; min-height:4.8em; }
+  .yrs button { padding:13px 0 11px; min-height:44px; } .yrs button::before { display:none; }
+  .yrs button::after { top:0; }
+  .halt { left:auto; right:var(--pad); bottom:auto; top:calc(var(--s)*.735 - 26px); }
+}
+@media (max-width:1240px) { .yrs button { font-size:1.05rem; } }
+@media (min-width:821px) { .yrs p { word-break:keep-all; overflow-wrap:anywhere; } }
+@media (max-width:560px) { .tech .chips.code { grid-template-columns:repeat(auto-fill,minmax(6.4em,1fr)); gap:0 12px; } .tech .chips.code li { font-size:.93rem; } .tech .table:has(.code) th:first-child { width:5.8em; min-width:0; white-space:nowrap; } .wind .who { text-wrap:balance; } }
+@media (prefers-reduced-motion:reduce) { .yrs button::before { transition:none; } .halt { display:none; } }
+@media print { .stage > canvas, .rig, .halt, .throw { display:none; } .wind { background:none; color:#000; } .stage { padding-left:0; min-height:0; } .yrs { display:block; } .yrs p { visibility:visible; min-height:0; font-size:11pt; } .wind * { color:#000 !important; } }
