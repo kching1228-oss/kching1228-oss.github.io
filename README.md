@@ -16,6 +16,7 @@
 - `fan-selection.html`：風機選機
 - `fan-airflow-pressure.html`：風量與靜壓計算、試算工具
 - `fan-types.html`：風機種類比較
+- `shun-kuang.html`：順光的歷史、工程實績和認證
 - `fan-products.html`：順光風機系列
 - `fan-replacement.html`：更換與訂做
 - `fan-energy.html`：風機節能

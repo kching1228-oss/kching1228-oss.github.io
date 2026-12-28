@@ -292,3 +292,10 @@ p, li, dd, td { text-wrap:pretty; }
 .ent a { font-weight:600; font-size:1.08rem; } .ent p { margin:4px 0 0; color:var(--mute); font-size:1rem; line-height:1.7; }
 [hidden] { display:none !important; }
 .all { margin:32px 0 0; font-size:1.15rem; font-weight:600; }
+/* 順光的重要數字 */
+.facts { display:grid; grid-template-columns:repeat(4,1fr); gap:28px 32px; margin:36px 0 12px; }
+.facts div { display:flex; flex-direction:column; border-top:2px solid var(--ink); padding-top:14px; }
+.facts dt { order:2; font-size:1rem; line-height:1.6; }
+.facts dd { order:1; font-size:clamp(2.1rem,4.4vw,3.1rem); font-weight:700; line-height:1.2; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.facts small { font-size:1.05rem; font-weight:600; margin-left:4px; }
+@media (max-width:900px) { .facts { grid-template-columns:1fr 1fr; gap:26px 24px; } }

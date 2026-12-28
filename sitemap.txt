@@ -29,6 +29,7 @@ https://kching1228-oss.github.io/unit-converter.html
 https://kching1228-oss.github.io/fan-airflow-pressure.html
 https://kching1228-oss.github.io/duct-size.html
 https://kching1228-oss.github.io/fan-speed.html
+https://kching1228-oss.github.io/shun-kuang.html
 https://kching1228-oss.github.io/fan-products.html
 https://kching1228-oss.github.io/fan-dimensions.html
 https://kching1228-oss.github.io/fan-types.html
