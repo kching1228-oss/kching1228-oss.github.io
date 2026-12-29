@@ -8,6 +8,7 @@
 - `fan-belt.html`：排風機皮帶斷裂與更換
 - `maintenance-contract.html`：社區風機保養合約
 - `custom-fan.html`：風機訂做
+- `fan-cases.html`：風機維修保養案例
 - `parking-garage-smell.html`：停車場有廢氣味
 - `fan-maintenance.html`：風機保養
 - `fan-troubleshooting.html`：故障排除
